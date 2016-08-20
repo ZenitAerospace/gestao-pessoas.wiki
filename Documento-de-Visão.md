@@ -1,10 +1,10 @@
 # Documento de Visão
 
 ## 1) Introdução
-&nbsp;&nbsp; A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.
+&nbsp;&nbsp;&nbsp;&nbsp; A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.
 
 ### 1.1) Escopo
-O escopo deste documento foi desenvolvido com o objetivo de explicitar as características deste projeto. A empresa júnior de aeroespacial da Universidade de Brasília da Faculdade do Gama, a Zenit Aerospace, busca automatizar alguns processos da empresa na área de gestão de pessoas diminuindo assim, sua atual ineficiência neste setor.
+&nbsp;&nbsp;&nbsp;&nbsp; O escopo deste documento foi desenvolvido com o objetivo de explicitar as características deste projeto. A empresa júnior de aeroespacial da Universidade de Brasília da Faculdade do Gama, a Zenit Aerospace, busca automatizar alguns processos da empresa na área de gestão de pessoas diminuindo assim, sua atual ineficiência neste setor.
 
 ### 1.2) Visão Geral
 Este documento foi dividido em seções as quais foram organizadas da seguinte forma:	
@@ -28,7 +28,7 @@ Este documento foi dividido em seções as quais foram organizadas da seguinte f
 | **As consequências são:**          | Ineficiência de escolha de membros para os projetos e a desmotivação para realizar certas atividades dos membros. |
 | **Uma solução bem sucedida seria:** | Um sistema que centralizaria as informações dos membros da empresa. |
 
-O principal problema que a empresa deseja solucionar é a ineficiência na gestão de pessoas. Este problema é ocasionado por sub problemas que estão apresentados no diagrama de causa e efeito representado pela figura 01:
+&nbsp;&nbsp;&nbsp;&nbsp; O principal problema que a empresa deseja solucionar é a ineficiência na gestão de pessoas. Este problema é ocasionado por sub problemas que estão apresentados no diagrama de causa e efeito representado pela figura 01:
 
        COLOCAR A IMAGEM DO FISHBONE
 
@@ -36,13 +36,13 @@ O principal problema que a empresa deseja solucionar é a ineficiência na gest�
 Nesse tópico será descrita as subdivisões do problema de ineficiência na gestão de pessoas.
 
 #### Motivação dos membros
-	O departamento de gestão de pessoas, preocupa-se com a falta de motivação de seus membros, pois esta, impacta no rendimento desses na empresa, por não haver um reconhecimento na realização de trabalhos resulta na diminuição de sua proatividade e empenho na execução das tarefas.
-	Atualmente, não há nenhum processo aplicado para resolver esse problema, apenas um desenho de uma solução que ainda não é executada.
+<p> &nbsp;&nbsp;&nbsp;&nbsp; O departamento de gestão de pessoas, preocupa-se com a falta de motivação de seus membros, pois esta, impacta no rendimento desses na empresa, por não haver um reconhecimento na realização de trabalhos resulta na diminuição de sua proatividade e empenho na execução das tarefas. </p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp; Atualmente, não há nenhum processo aplicado para resolver esse problema, apenas um desenho de uma solução que ainda não é executada.</p>
 
 #### Acompanhamento individual
-  <p>O departamento de gestão de pessoas, não consegue acompanhar as atividades internas e externas desempenhadas pelos membros dentro da própria empresa. Entende-se como atividades internas aquelas relacionadas ao desempenho delas dentro da própria empresa, atribuídas pelos gestores dos departamentos a seus assessores, assim como as dos gestores de projetos ao integrantes. Como externas, os trabalhos realizados pelos membros que não estejam associadas a empresa, tais como participações em congressos, outros projetos. </p>
-   <p> Apenas os próprios gestores, ao qual o membro é subordinado, conseguem acompanhar as tarefas internas dos projetos e do departamento destinadas a ele. Dessa forma, o departamento não é capaz de saber quais membros possuem um bom desempenho e atividades externas o membro tem.</p>
-   <p> &nbsp;&nbsp; Além disso, os gestores traçam um perfil ideal, ao qual o assessor deve seguir. Atualmente, isto é feito em papel, o que dificulta o gestor de pessoas acompanhar a evolução do perfil do membro e se este está realmente tendo alguma evolução.</p>
+  <p> &nbsp;&nbsp;&nbsp;&nbsp; O departamento de gestão de pessoas, não consegue acompanhar as atividades internas e externas desempenhadas pelos membros dentro da própria empresa. Entende-se como atividades internas aquelas relacionadas ao desempenho delas dentro da própria empresa, atribuídas pelos gestores dos departamentos a seus assessores, assim como as dos gestores de projetos ao integrantes. Como externas, os trabalhos realizados pelos membros que não estejam associadas a empresa, tais como participações em congressos, outros projetos. </p>
+   <p> &nbsp;&nbsp;&nbsp;&nbsp; Apenas os próprios gestores, ao qual o membro é subordinado, conseguem acompanhar as tarefas internas dos projetos e do departamento destinadas a ele. Dessa forma, o departamento não é capaz de saber quais membros possuem um bom desempenho e atividades externas o membro tem.</p>
+   <p> &nbsp;&nbsp;&nbsp;&nbsp; Além disso, os gestores traçam um perfil ideal, ao qual o assessor deve seguir. Atualmente, isto é feito em papel, o que dificulta o gestor de pessoas acompanhar a evolução do perfil do membro e se este está realmente tendo alguma evolução.</p>
 
 
 
