@@ -1,7 +1,7 @@
 # Documento de Visão
 
 ## 1) Introdução
-·· A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma. ·· 
+&nbsp;&nbsp; A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.
 
 ### 1.1) Escopo
 O escopo deste documento foi desenvolvido com o objetivo de explicitar as características deste projeto. A empresa júnior de aeroespacial da Universidade de Brasília da Faculdade do Gama, a Zenit Aerospace, busca automatizar alguns processos da empresa na área de gestão de pessoas diminuindo assim, sua atual ineficiência neste setor.
@@ -42,7 +42,7 @@ Nesse tópico será descrita as subdivisões do problema de ineficiência na ges
 #### Acompanhamento individual
   <p>O departamento de gestão de pessoas, não consegue acompanhar as atividades internas e externas desempenhadas pelos membros dentro da própria empresa. Entende-se como atividades internas aquelas relacionadas ao desempenho delas dentro da própria empresa, atribuídas pelos gestores dos departamentos a seus assessores, assim como as dos gestores de projetos ao integrantes. Como externas, os trabalhos realizados pelos membros que não estejam associadas a empresa, tais como participações em congressos, outros projetos. </p>
    <p> Apenas os próprios gestores, ao qual o membro é subordinado, conseguem acompanhar as tarefas internas dos projetos e do departamento destinadas a ele. Dessa forma, o departamento não é capaz de saber quais membros possuem um bom desempenho e atividades externas o membro tem.</p>
-   <p> Além disso, os gestores traçam um perfil ideal, ao qual o assessor deve seguir. Atualmente, isto é feito em papel, o que dificulta o gestor de pessoas acompanhar a evolução do perfil do membro e se este está realmente tendo alguma evolução.</p>
+   <p> &nbsp;&nbsp; Além disso, os gestores traçam um perfil ideal, ao qual o assessor deve seguir. Atualmente, isto é feito em papel, o que dificulta o gestor de pessoas acompanhar a evolução do perfil do membro e se este está realmente tendo alguma evolução.</p>
 
 
 
