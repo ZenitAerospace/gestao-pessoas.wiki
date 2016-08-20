@@ -74,7 +74,7 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 
 ##3) Descrição dos Envolvidos e dos Usuários
 
-###3.1 Resumo dos Envolvidos:
+###3.1) Resumo dos Envolvidos:
 
 | Nome  | Descrição  | Responsabilidades  |
 |---|---|---|
@@ -83,9 +83,25 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 | Professora | Ministra a disciplina de Desenho de Software | Auxiliar equipe de desenvolvedores  |
 | Monitores | Monitores da disciplina de Desenho de Software | Acompanhar, avaliar e auxiliar o desenvolvimento do projeto |
 	
-###3.2 Resumo dos Usuários:
+###3.2) Resumo dos Usuários:
 | Nome  | Descrição  |
 |---|---|
 | Gestores |  |
 | Trainees |  |
 | Assessores |  |
+
+### 4) Funcionalidades do produto
+<p> &nbsp;&nbsp;&nbsp;&nbsp; As funcionalidades do produto descreverão as características e benefícios que o sistema proporcionará a quem se beneficiará dele.</p>
+
+| Funcionalidade  | Descrição  |
+|---|---|
+| **Manter informações acadêmicas** | Os membros da empresa precisam inserir e manter atualizada suas informações acadêmicas, para permitir à empresa conhecê-los. |
+| **Manter informações profissionais** | Os membros da empresa precisam inserir e manter atualizada suas informações profissionais, para permitir à empresa conhecê-los. |
+| **Manter informações de participações em projetos** | Os membros da empresa precisam inserir e manter atualizada suas informações relativas aos projetos da faculdade e da própria Zenit, para permitir à empresa conhecê-los.|
+| **Manter informações pessoais** | Os membros da empresa precisam inserir e manter atualizada suas informações relativas aos dados pessoais, para permitir à empresa conhecê-los.|
+| **Gerenciamento de perfis profissionais** | Os gestores precisam inserir o perfil dos assessores para poder acompanhar a evolução do perfil deles até o ideal.|
+|**Acompanhamento motivacional dos membros** | O gestor de pessoas quer saber o quanto os funcionários tiveram de desempenho baseados nos critérios pontuados por ele, para poder bonificar, com o prêmio escolhido pelos próprios funcionários, os que obtiveram maior desempenho. |
+| **Suporte ao acompanhamento dos gestores** | Os gestores da Zenit querem ter acesso as informações dos membros e poder notificar ao gestor de pessoas os membros que não estejam bem. | 
+| **Acompanhamento de presença** | Responsável por gerenciar o quadro de horários dos membros da empresa, com a geração de um relatório de presença, a fim de identificar membros não assíduos |
+| ** ** | |
+
