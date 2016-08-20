@@ -64,6 +64,22 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 #### Não cumprimento de horários
 <p> &nbsp;&nbsp;&nbsp;&nbsp; Como o problema de não cumprimento de horário, é relacionado também a sobre carga dos alunos com o outras atividades, essa parte do problema não terá uma solução em software. Sendo assim, será tratado apenas a ineficiência na lista de presença com uma lista de presença digital cuja assinatura é feita de forma automática, gerando uma visualização gráfica da assiduidade, eliminando a parte do problema do membro esquecer de assinar ou simplesmente, algum membro assinar por outro, com possibilidade de alertar para o gesto de pessoas caso hajam muitas faltas de um membro. </p>
 
+### 2.2.3) Beneficiados da solução
+#### O gestor de pessoas
+<p> &nbsp;&nbsp;&nbsp;&nbsp; A solução proposta, está focada em facilitar o processo do gestor de pessoas da Zenit, proporcionando a este a automatização dessas atividades tornando-as mais eficientes e eficaz, aumentando assim, sua produtividade.</p> 
+#### Os gestores
+<p> &nbsp;&nbsp;&nbsp;&nbsp; Uma das caraterísticas do sistema, é o conhecimento dos assessores pelos seus gestores. O sistema possibilita ao gestor dados do perfil do membro para que este  possa traçar medidas para moldar os seus assessores de modo que seus perfis  cheguem o mais perto do perfil ideal de cada necessidade do seu gestor.</p>
+#### Os assessores
+<p> &nbsp;&nbsp;&nbsp;&nbsp; Como cada gestor terá um maior domínio dos conhecimentos sobre seus assessores, sendo assim os assessores serão melhor geridos, além do que, uma das características do sistema é motivar seus membros, e os assessores serão bonificados por essa característica do sistema.</p>
 
+##3) Descrição dos Envolvidos e dos Usuários
 
+###3.1 Resumo dos Envolvidos:
 
+| Nome  | Descrição  | Responsabilidades  |
+|---|---|---|
+| Desenvolvedores | Alunos da disciplina de Desenho de Software  | Arquitetar e implementar o software  |
+| Cliente | Dono do produto  | Informar requisitos do sistema e avaliar o software |
+| Professora | Ministra a disciplina de Desenho de Software | Auxiliar equipe de desenvolvedores  |
+| Monitores | Monitores da disciplina de Desenho de Software | Acompanhar, avaliar e auxiliar o desenvolvimento do projeto |
+	
