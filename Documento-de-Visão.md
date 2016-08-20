@@ -83,3 +83,9 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 | Professora | Ministra a disciplina de Desenho de Software | Auxiliar equipe de desenvolvedores  |
 | Monitores | Monitores da disciplina de Desenho de Software | Acompanhar, avaliar e auxiliar o desenvolvimento do projeto |
 	
+###3.2 Resumo dos Usuários:
+| Nome  | Descrição  |
+|---|---|
+| Gestores |  |
+| Trainees |  |
+| Assessores |  |
