@@ -1,7 +1,7 @@
 # Documento de Visão
 
 ## 1) Introdução
-A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.  
+·· A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.  
 
 ### 1.1) Escopo
 O escopo deste documento foi desenvolvido com o objetivo de explicitar as características deste projeto. A empresa júnior de aeroespacial da Universidade de Brasília da Faculdade do Gama, a Zenit Aerospace, busca automatizar alguns processos da empresa na área de gestão de pessoas diminuindo assim, sua atual ineficiência neste setor.
