@@ -8,7 +8,7 @@ O escopo deste documento foi desenvolvido com o objetivo de explicitar as caract
 
 ### 1.2) Visão Geral
 Este documento foi dividido em seções as quais foram organizadas da seguinte forma:	
-+ Posicionamento, tópico 02 , é exposto uma descrição sobre a oportunidade de negócio, tópico 2.1, e o problema ao qual nossa aplicação se dispõem a resolver, no tópico 2.2. A seção de problema, se subdivide em mais 3 seções, sendo estas: 
+1. Posicionamento, tópico 02 , é exposto uma descrição sobre a oportunidade de negócio, tópico 2.1, e o problema ao qual nossa aplicação se dispõem a resolver, no tópico 2.2. A seção de problema, se subdivide em mais 3 seções, sendo estas: 
 
 * Subdivisões do problema, tópico 2.2.1, na qual será descrita as subdivisões do problema de ineficiência na gestão de pessoas;
 * Solução, tópico 2.2.2, trata das soluções adotadas para cada subproblema e analise dos problemas que serão solucionados pelo sistema em questão;
