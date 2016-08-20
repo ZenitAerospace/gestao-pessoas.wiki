@@ -40,9 +40,9 @@ Nesse tópico será descrita as subdivisões do problema de ineficiência na ges
 	Atualmente, não há nenhum processo aplicado para resolver esse problema, apenas um desenho de uma solução que ainda não é executada.
 
 #### Acompanhamento individual
-  O departamento de gestão de pessoas, não consegue acompanhar as atividades internas e externas desempenhadas pelos membros dentro da própria empresa. Entende-se como atividades internas aquelas relacionadas ao desempenho delas dentro da própria empresa, atribuídas pelos gestores dos departamentos a seus assessores, assim como as dos gestores de projetos ao integrantes. Como externas, os trabalhos realizados pelos membros que não estejam associadas a empresa, tais como participações em congressos, outros projetos.
-   Apenas os próprios gestores, ao qual o membro é subordinado, conseguem acompanhar as tarefas internas dos projetos e do departamento destinadas a ele. Dessa forma, o departamento não é capaz de saber quais membros possuem um bom desempenho e atividades externas o membro tem.
-   Além disso, os gestores traçam um perfil ideal, ao qual o assessor deve seguir. Atualmente, isto é feito em papel, o que dificulta o gestor de pessoas acompanhar a evolução do perfil do membro e se este está realmente tendo alguma evolução.
+  <p>O departamento de gestão de pessoas, não consegue acompanhar as atividades internas e externas desempenhadas pelos membros dentro da própria empresa. Entende-se como atividades internas aquelas relacionadas ao desempenho delas dentro da própria empresa, atribuídas pelos gestores dos departamentos a seus assessores, assim como as dos gestores de projetos ao integrantes. Como externas, os trabalhos realizados pelos membros que não estejam associadas a empresa, tais como participações em congressos, outros projetos. </p>
+   <p> Apenas os próprios gestores, ao qual o membro é subordinado, conseguem acompanhar as tarefas internas dos projetos e do departamento destinadas a ele. Dessa forma, o departamento não é capaz de saber quais membros possuem um bom desempenho e atividades externas o membro tem.</p>
+   <p> Além disso, os gestores traçam um perfil ideal, ao qual o assessor deve seguir. Atualmente, isto é feito em papel, o que dificulta o gestor de pessoas acompanhar a evolução do perfil do membro e se este está realmente tendo alguma evolução.</p>
 
 
 
