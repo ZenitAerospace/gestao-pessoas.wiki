@@ -107,6 +107,7 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 
 ### 5) Requisitos não funcionais
 | **Segurança** | Apenas usuários com privilégio de acesso de Gestor poderão visualizar informações de desempenho. |
+|---|---|
 | **Integridade** | A atualização das informações do usuário é feita pelo próprio usuário ou usuários com perfil de acesso de gestor. |
 | **Portabilidade** | O serviço web deve estar disponível para funcionar tanto no Windows quanto no Linux. |
 | **Design** | O sistema deve ter uma interface que permita integrar com outros módulos de sistemas a serem construídos. Uso do padrão arquitetural em três camadas: model-view-controller. |
