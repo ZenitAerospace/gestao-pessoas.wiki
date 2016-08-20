@@ -25,7 +25,7 @@ Este documento foi dividido em seções as quais foram organizadas da seguinte f
 | O problema da empresa é:       | Ineficiência na gestão  |
 | ------------- |:-------------:| 
 | **Afeta:**                         | Os gestores da Zenit    |
-| ------------- |: :| 
+|  | | 
 | **As consequências são:**          | Ineficiência de escolha de membros para os projetos e a desmotivação para realizar certas atividades dos membros. |
 | ------------- |:-------------:| 
 | **Uma solução bem sucedida seria:** | Um sistema que centralizaria as informações dos membros da empresa. |
