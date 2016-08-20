@@ -1,5 +1,3 @@
-# Documento de Visão
-
 ## 1) Introdução
 &nbsp;&nbsp;&nbsp;&nbsp; A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.
 
@@ -45,6 +43,11 @@ Nesse tópico será descrita as subdivisões do problema de ineficiência na ges
    <p> &nbsp;&nbsp;&nbsp;&nbsp; Além disso, os gestores traçam um perfil ideal, ao qual o assessor deve seguir. Atualmente, isto é feito em papel, o que dificulta o gestor de pessoas acompanhar a evolução do perfil do membro e se este está realmente tendo alguma evolução.</p>
 
 
+#### Falta de dados sobre os membros
+<p> &nbsp;&nbsp;&nbsp;&nbsp; Atualmente, a empresa contém apenas os dados pessoais dos membros, tais como: número de contato, e-mail, nome, endereço, idade, entre outros, estes  considerados superficiais pelo gestor de pessoas.  Como consequência, os gestores não tem conhecimento sobre as habilidades e capacidades dos integrantes da empresa, o que dificulta o direcionamento destes para novos projetos e atividades a serem desempenhadas em nome da empresa.</p>
+#### Não cumprimento de horários
+<p> &nbsp;&nbsp;&nbsp;&nbsp; O não cumprimento de horários é ocasionado por vários fatores, entre eles a falta de motivação dos membros, a sobre carga com outras atividades fora da empresa e o monitoramento ineficiente de presença, atrapalhando assim, o desempenho dos membros nas atividades designadas a eles.
+Atualmente, a empresa tem uma lista de presença em papel, nela os membros assinam seu nome, todos os dias que foram trabalhados. Sendo que, ninguém monitora se isso ocorre ou não, e muitas das vezes eles esquecem de preenchê-la, com isso conclui-se que estes membros não estão cumprindo com suas obrigações. </p>
 
 
 
