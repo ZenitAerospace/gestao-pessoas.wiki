@@ -13,3 +13,19 @@ Este documento foi dividido em seções as quais foram organizadas da seguinte f
   * Subdivisões do problema, tópico 2.2.1, na qual será descrita as subdivisões do problema de ineficiência na gestão de pessoas;
   * Solução, tópico 2.2.2, trata das soluções adotadas para cada subproblema e analise dos problemas que serão solucionados pelo sistema em questão;
   * Beneficiados da solução, tópico 2.2.3, expõe atores que serão beneficiados com o software;
+
+## 2) Posicionamento
+### 2.1) Oportunidade de Negócios
+
+	FAZER ISSO 	
+
+
+### 2.2) Descrição do Problema
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
