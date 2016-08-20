@@ -93,6 +93,7 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 ### 4) Funcionalidades do produto
 <p> &nbsp;&nbsp;&nbsp;&nbsp; As funcionalidades do produto descreverão as características e benefícios que o sistema proporcionará a quem se beneficiará dele.</p>
 
+####4.1) Requisitos Funcionais
 | Funcionalidade  | Descrição  |
 |---|---|
 | **Manter informações acadêmicas** | Os membros da empresa precisam inserir e manter atualizada suas informações acadêmicas, para permitir à empresa conhecê-los. |
@@ -105,7 +106,7 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 | **Acompanhamento de presença** | Responsável por gerenciar o quadro de horários dos membros da empresa, com a geração de um relatório de presença, a fim de identificar membros não assíduos |
 
 
-### 5) Requisitos não funcionais
+#### 4.2) Requisitos não funcionais
 | **Segurança** | Apenas usuários com privilégio de acesso de Gestor poderão visualizar informações de desempenho. |
 |---|---|
 | **Integridade** | A atualização das informações do usuário é feita pelo próprio usuário ou usuários com perfil de acesso de gestor. |
