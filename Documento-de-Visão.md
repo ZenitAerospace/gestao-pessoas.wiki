@@ -1,3 +1,4 @@
+## Histórico de versão
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|---|
 | 19/08/2016 | 1.0 | Criação do Documento | Eduardo Nunes |
