@@ -49,5 +49,21 @@ Nesse tópico será descrita as subdivisões do problema de ineficiência na ges
 <p> &nbsp;&nbsp;&nbsp;&nbsp; O não cumprimento de horários é ocasionado por vários fatores, entre eles a falta de motivação dos membros, a sobre carga com outras atividades fora da empresa e o monitoramento ineficiente de presença, atrapalhando assim, o desempenho dos membros nas atividades designadas a eles.
 Atualmente, a empresa tem uma lista de presença em papel, nela os membros assinam seu nome, todos os dias que foram trabalhados. Sendo que, ninguém monitora se isso ocorre ou não, e muitas das vezes eles esquecem de preenchê-la, com isso conclui-se que estes membros não estão cumprindo com suas obrigações. </p>
 
+###2.2.2) Solução
+<p> &nbsp;&nbsp;&nbsp;&nbsp; Esse tópico trata das soluções adotadas para cada subproblema descrito no tópico anterior, analisando os problemas que serão solucionados pelo sistema em questão.
+Motivação dos membros <p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp; O gestor de pessoas tem um processo desenhado que  ajuda a entender quais as motivações dos assessores e bonifica quem cumpre com os critérios a serem definidos por ele, resolvendo em tese, todos os derivados desse problema apresentado na Figura 01. Por conseguinte, ao considerar que o problema possui uma solução completa definida por um processo, este produto o automatizará. </p>
+
+#### Acompanhamento individual
+
+<p> &nbsp;&nbsp;&nbsp;&nbsp; Para que o gestores possam cumprir suas funções e acompanhar as atividades e desempenho dos membros, a solução é produzir um histórico de realizações dos membros preenchidas pelos gestores responsáveis, de forma que somente os gestores e o próprio membro tenham acesso.
+O gestor salva um perfil ideal e o atual de um assessor e atualiza as informações de acordo com o desenvolvimento dele, mantendo um histórico para que o gestor responsável, o gestor de pessoas e o próprio integrante possam visualizar a evolução.</p>
+#### Falta de dados sobre os membros
+<p> &nbsp;&nbsp;&nbsp;&nbsp; Armazenar todas as informações pessoais em um banco de dados, além de adicionar as demais informações que a empresa tem interesse em conhecer sobre os seus membros.</p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp; A solução não determinará um processo para a atualização das informações, apenas disponibilizará que estes possam ser manipulados e armazenados em uma base de dados. </p>
+#### Não cumprimento de horários
+<p> &nbsp;&nbsp;&nbsp;&nbsp; Como o problema de não cumprimento de horário, é relacionado também a sobre carga dos alunos com o outras atividades, essa parte do problema não terá uma solução em software. Sendo assim, será tratado apenas a ineficiência na lista de presença com uma lista de presença digital cuja assinatura é feita de forma automática, gerando uma visualização gráfica da assiduidade, eliminando a parte do problema do membro esquecer de assinar ou simplesmente, algum membro assinar por outro, com possibilidade de alertar para o gesto de pessoas caso hajam muitas faltas de um membro. </p>
+
+
 
 
