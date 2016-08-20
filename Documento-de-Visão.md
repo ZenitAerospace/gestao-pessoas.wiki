@@ -103,5 +103,12 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 |**Acompanhamento motivacional dos membros** | O gestor de pessoas quer saber o quanto os funcionários tiveram de desempenho baseados nos critérios pontuados por ele, para poder bonificar, com o prêmio escolhido pelos próprios funcionários, os que obtiveram maior desempenho. |
 | **Suporte ao acompanhamento dos gestores** | Os gestores da Zenit querem ter acesso as informações dos membros e poder notificar ao gestor de pessoas os membros que não estejam bem. | 
 | **Acompanhamento de presença** | Responsável por gerenciar o quadro de horários dos membros da empresa, com a geração de um relatório de presença, a fim de identificar membros não assíduos |
-| ** ** | |
 
+
+### 5) Requisitos não funcionais
+| **Segurança** | Apenas usuários com privilégio de acesso de Gestor poderão visualizar informações de desempenho. |
+| **Integridade** | A atualização das informações do usuário é feita pelo próprio usuário ou usuários com perfil de acesso de gestor. |
+| **Portabilidade** | O serviço web deve estar disponível para funcionar tanto no Windows quanto no Linux. |
+| **Design** | O sistema deve ter uma interface que permita integrar com outros módulos de sistemas a serem construídos. Uso do padrão arquitetural em três camadas: model-view-controller. |
+| **Usabilidade** | O sistema deve adaptar as interfaces de interação com o usuário de acordo com a resolução dos dispositivos.|
+| **Disponibilidade** | O sistema deve estar disponível de segunda a sábado, 24 horas por dia. O sistema deve estar disponível para acesso a qualquer rede. |
