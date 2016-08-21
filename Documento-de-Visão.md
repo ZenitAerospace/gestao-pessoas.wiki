@@ -1,7 +1,8 @@
 ## Histórico de versão
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|---|
-| 19/08/2016 | 1.0 | Criação do Documento de visão | Eduardo Nunes |
+| 19/08/2016 | 1.0 | Criação do Documento de visão                   | Eduardo Nunes   |
+| 20/08/2016 | 2.0 | Finalização de tópicos de descrição do problema | Matheus Miranda |
 
 ## 1) Introdução
 &nbsp;&nbsp;&nbsp;&nbsp; A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.
@@ -16,13 +17,21 @@ Este documento foi dividido em seções as quais foram organizadas da seguinte f
   * Subdivisões do problema, tópico 2.2.1, na qual será descrita as subdivisões do problema de ineficiência na gestão de pessoas;
   * Solução, tópico 2.2.2, trata das soluções adotadas para cada subproblema e analise dos problemas que serão solucionados pelo sistema em questão;
   * Beneficiados da solução, tópico 2.2.3, expõe atores que serão beneficiados com o software;
+  
++ Descrição dos envolvidos e usuários, tópico 3, tópico que aborda e detalha os atributos dos principais envolvidos e usuários do sistema;
+  * Resumo dos envolvidos, tópico 3.1, descreve os atributos nome, decrição e responsabilidade para cada um dos envolvidos;
+  * Resumo dos usuários, tópico 3.2, descreve os atributos nome e descrição para cada um dos usuários;
 
-       TERMINAR ISSO
++ Funcionalidades do produto, tópico 4, descreve as funcionalidades que o sistema deve possuir mapeadas em requisitos funcionais. Esta seção engloba também outros requisitos da aplicação relacionados à aspectos de segurança, integridade, usabilidade e etc, estes estão mapeados em requisitos não funcionais.
+  * Requisitos funcionais, tópico 4.1, descreve cada uma das funcionalidades do sistema;
+  * Requisitos não funcionais, tópico 4.2, descreve cada um dos requisitos não funcionais do sistema;
 
 ## 2) Posicionamento
 ### 2.1) Oportunidade de Negócios
 
-	FAZER ISSO 	
+  <p> &nbsp;&nbsp;&nbsp;&nbsp; Dentro do contexto de uma empresa, é de extrema importância que seja feito com qualidade o processo de gerenciamento de recursos humanos. A forma como as pessoas são gerenciadas influi diretamente no bom andamento dos processos da empresa e o sucesso de suas atividades. Sendo os aspectos de recursos humanos de extrema importância para contextos de negócios, torna-se igualmente importante a existência de um processo para gerenciamento desses recursos.</p>
+	<p> &nbsp;&nbsp;&nbsp;&nbsp; A Zenit é uma Empresa Júnior da Universidade de Brasília – Faculdade do Gama, em que os funcionários são os próprios alunos da universidade. Devido a diversos fatores, a empresa percebeu que possui sérias dificuldades para gerenciar seus membros, com falhas no acompanhamento individual dos membros em relação ao seus horários e tarefas específicas. Além disso, muitas vezes fatores como motivação, falta de tempo disponível e outros possíveis motivos que estão influenciando no desempenho dos membros não estão recebendo a devida atenção, consequentemente reduzindo a qualidade de suas atividades na empresa, o que por sua vez afeta diretamente a empresa como um todo.</p>
+	<p> &nbsp;&nbsp;&nbsp;&nbsp; Tendo em vista tais aspectos, o principal objetivo da solução de software descrita neste documento é auxiliar a empresa no gerenciamento de seus Recursos Humanos. Tal ferramenta influenciará seu processo como um todo, e possui o objetivo de ampliar a qualidade dos serviços prestados pela empresa.</p> 	
 
 
 ### 2.2) Descrição do Problema
@@ -36,6 +45,8 @@ Este documento foi dividido em seções as quais foram organizadas da seguinte f
 &nbsp;&nbsp;&nbsp;&nbsp; O principal problema que a empresa deseja solucionar é a ineficiência na gestão de pessoas. Este problema é ocasionado por sub problemas que estão apresentados no diagrama de causa e efeito representado pela figura 01:
 
        COLOCAR A IMAGEM DO FISHBONE
+
+
 
 ### 2.2.1) Subdivisões do problema
 Nesse tópico será descrita as subdivisões do problema de ineficiência na gestão de pessoas.
