@@ -44,9 +44,8 @@ Este documento foi dividido em seções as quais foram organizadas da seguinte f
 
 &nbsp;&nbsp;&nbsp;&nbsp; O principal problema que a empresa deseja solucionar é a ineficiência na gestão de pessoas. Este problema é ocasionado por sub problemas que estão apresentados no diagrama de causa e efeito representado pela figura 01:
 
-       COLOCAR A IMAGEM DO FISHBONE
-
-
+[[images/fishbone.png]]
+figura 01- fishbone
 
 ### 2.2.1) Subdivisões do problema
 Nesse tópico será descrita as subdivisões do problema de ineficiência na gestão de pessoas.
