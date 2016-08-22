@@ -1,0 +1,40 @@
+==Tabela de histórico==
+{|
+!Versão!!Data!!Modificação!!Autor
+|-
+|0.1||22/08/2016||Adicionado campos para informações pessoais||Artur Bersan e Marcelo Ferreira
+|}
+
+==Regras de negócios==
+
+===Informações pessoais===
+
+'''[RN01]''': Nome
+{|
+!Campo!!Formato!!Tipo!!Obrigatoriedade!!Mutabilidade
+|-
+|Nome||[A-z ]+||string||sim||baixíssma
+|}
+
+'''[RN02]''': Telefone
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade
+|-
+|Telefone|| ( [0-9]{2,3} )[0-9]{4,5}-[0-9]{4} ||string||sim||baixíssma
+|}
+
+'''[RN03]''': Email
+{|
+!Campo!!Formato(rexex)!!Tipo!!Obrigatoriedade!!Mutabilidade
+|-
+|Email pessoal||^([^@\s]+)@((?:[-a-z0-9]+\.)+[a-z]{2,})$||string||sim||baixíssma
+|-
+|Email zenit||^([^@\s]+)@zenitaerospace.com$ ||string||sim||baixíssma
+|}
+
+'''[RN04]''': Registro único
+{|
+!Campo!!Formato!!Tipo!!Obrigatoriedade!!Mutabilidade
+|-
+|RG||[0-9]+||string||sim||baixíssma
+|}
