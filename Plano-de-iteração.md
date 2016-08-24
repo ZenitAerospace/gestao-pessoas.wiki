@@ -3,16 +3,16 @@
 |---|---|---|---|---|
 | 22/08/2016 | 0.1 | Criação do plano de iteração | Eduardo Nunes |
 
-| Atividade  | Descrição  | Responsável | Data | Anexo do documento |
+| Atividade  | Descrição  | Responsável | Anexo do documento |
 |---|---|---|---|---|
-| Definir tema de projeto | Realizar reunião para brainstorming de temas e analisar as possibildades | Equipe | DATA | -| 
+| Definir tema de projeto | Realizar reunião para brainstorming de temas e analisar as possibildades | Equipe | -| 
 |Documento de Visão |Estabelecer uma visão clara a respeito do projeto | Eduardo Nunes / Matheus Miranda |-| 
 |Documento de Arquitetura | Obter uma visão geral da arquitetura do projeto | Artur Bersan / Marcelo|-| 
 |Modelo de caso de uso| Descrever as funcionalidades para o sistema| Matheus Miranda / Marcelo Herton|-|
 |Folha de estilo| Definir um padrão de codificação| Matheus Miranda | - |
-|Especificação suplementar | Definir e expor os requisitos não funcionais | Matheus Miranda / Artur Bersan | - |
+|Especificação suplementar | Definir e expor os requisitos não funcionais | Marcelo Herton / Artur Bersan | - |
 |Implementação|Definir quais são os as features que serão implementadas| Equipe  | - |  
 |Integração|Integrar o código construído ao repositório do git| Equipe |- | 
-| Modelo de domínio | Definir um modelo de visualização dos conceitos de domínio | - |
-| Especificação dos casos de uso | Definir requisitos do sistema| -|
+| Modelo de domínio | Definir um modelo de visualização dos conceitos de domínio | Eduardo Nunes / Artur Bersan| - |
+| Especificação dos casos de uso | Definir requisitos do sistema| Equipe |-| 
 
