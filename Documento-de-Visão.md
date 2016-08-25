@@ -3,6 +3,7 @@
 |---|---|---|---|---|
 | 19/08/2016 | 1.0 | Criação do Documento de visão                   | Eduardo Nunes   |
 | 20/08/2016 | 2.0 | Adição de tópicos da descrição do problema | Matheus Miranda |
+| 24/08/2016 | 2.1 | Revisão do tópico de envolvidos e usuário | Marcelo Ferreira |
 
 ## 1) Introdução
 &nbsp;&nbsp;&nbsp;&nbsp; A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.
@@ -95,17 +96,17 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 
 | Nome  | Descrição  | Responsabilidades  |
 |---|---|---|
-| Desenvolvedores | Alunos da disciplina de Desenho de Software  | Arquitetar e implementar o software  |
-| Cliente | Dono do produto  | Informar requisitos do sistema e avaliar o software |
-| Professora | Ministra a disciplina de Desenho de Software | Auxiliar equipe de desenvolvedores  |
-| Monitores | Monitores da disciplina de Desenho de Software | Acompanhar, avaliar e auxiliar o desenvolvimento do projeto |
+| Desenvolvedores | Alunos da disciplina de Desenho de Software  | Gerênciar o desenvolvimento, projetar, documentar, implementar e implantar o software |
+| Cliente | Dono do produto  | Informar requisitos do sistema, validar o que foi construído, aceitar mudanças no projeto |
+| Professora | Ministra a disciplina de Desenho de Software | Acompanhar, avaliar e auxiliar o desenvolvimento do projeto |
+| Monitores | Monitores da disciplina de Desenho de Software | Auxiliar equipe de desenvolvedores |
 	
 ###3.2) Resumo dos Usuários:
-| Nome  | Descrição  |
-|---|---|
-| Gestores |  |
-| Trainees |  |
-| Assessores |  |
+| Nome | Descrição | Tipo de usuário |
+|---|---|---|
+| Gestores | Controlam as informações de todos os usuários, interessados em buscar análise dos dados registrados. | Primário |
+| Trainees | Possuem acesso temporário a empresa, podendo se tornarem assessores ou não. | Secundário |
+| Assessores | São os membros comuns da empresa, que podem apenas manter seus dados e fazer buscas.  | Primário |
 
 ### 4) Funcionalidades do produto
 <p> &nbsp;&nbsp;&nbsp;&nbsp; As funcionalidades do produto descreverão as características e benefícios que o sistema proporcionará a quem se beneficiará dele.</p>
@@ -128,7 +129,6 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 |---|---|
 | **Segurança** | Apenas usuários com privilégio de acesso de Gestor poderão visualizar informações de desempenho. |
 | **Integridade** | A atualização das informações do usuário é feita pelo próprio usuário ou usuários com perfil de acesso de gestor. |
-| **Portabilidade** | O serviço web deve estar disponível para funcionar tanto no Windows quanto no Linux. |
 | **Design** | O sistema deve ter uma interface que permita integrar com outros módulos de sistemas a serem construídos. Uso do padrão arquitetural em três camadas: model-view-controller. |
 | **Usabilidade** | O sistema deve adaptar as interfaces de interação com o usuário de acordo com a resolução dos dispositivos.|
 | **Disponibilidade** | O sistema deve estar disponível de segunda a sábado, 24 horas por dia. O sistema deve estar disponível para acesso a qualquer rede. |
