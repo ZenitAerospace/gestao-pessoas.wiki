@@ -5,6 +5,8 @@
 |0.1||22/08/2016||Adicionado campos para informações pessoais||Artur Bersan e Marcelo Ferreira
 |-
 |0.2||24/08/2016||Adiconado campos de exemplo||Marcelo Ferreira
+|-
+|0.3||25/08/2016||Adiconado informações acadêmicas||Artur Bersan
 |}
 
 ==Regras de negócios==
@@ -49,5 +51,12 @@
 {|
 !Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
 |-
-|Nome!![A-z]+!!strimg!!sim!!baixíssima!!Desenho de Software
+|Nome||[A-z]+||string||sim||baixíssima||Desenho de Software
+|}
+
+'''[RNO5]''': Disciplina
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Nome||[A-z]+ ||string||sim||baixíssma||Desenho de Software
 |}
