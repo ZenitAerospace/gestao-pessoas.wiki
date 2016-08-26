@@ -4,9 +4,11 @@
 |-
 |0.1||22/08/2016||Adicionado campos para informações pessoais||Artur Bersan e Marcelo Ferreira
 |-
-|0.2||24/08/2016||Adiconado campos de exemplo||Marcelo Ferreira
+|0.2||24/08/2016||Adicionado campos de exemplo||Marcelo Ferreira
 |-
-|0.3||25/08/2016||Adiconado informações acadêmicas||Artur Bersan
+|0.3||25/08/2016||Adicionado informações acadêmicas||Artur Bersan
+|-
+||0.4||25/08/2016||Adicionado informações da Zenit||Artur Bersan
 |}
 
 ==Regras de negócios==
@@ -17,30 +19,30 @@
 {|
 !Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
 |-
-|Nome|| [A-z ]+ ||string||sim||baixíssma||Antonio Marcos
+|Nome|| [A-z ]+ ||string||sim||baixíssima||Antonio Marcos
 |}
 
 '''[RN02]''': Telefone
 {|
 !Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
 |-
-|Telefone|| ([0-9]{2,3})[0-9]{4,5}-[0-9]{4} ||string||sim||baixíssma||(61)12345-1234
+|Telefone|| ([0-9]{2,3})[0-9]{4,5}-[0-9]{4} ||string||sim||baixíssima||(61)12345-1234
 |}
 
 '''[RN03]''': Email
 {|
 !Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
 |-
-|Email pessoal||^([^@\s]+)@((?:[-a-z0-9]+\.)+[a-z]{2,})$||string||sim||baixíssma||usuario@mail.com
+|Email pessoal||^([^@\s]+)@((?:[-a-z0-9]+\.)+[a-z]{2,})$||string||sim||baixíssima||usuario@mail.com
 |-
-|Email zenit||^([^@\s]+)@zenitaerospace.com$||string||sim||baixíssma||usuario@zenitaerospace.com
+|Email Zenit||^([^@\s]+)@zenitaerospace.com$||string||sim||baixíssma||usuario@zenitaerospace.com
 |}
 
 '''[RN04]''': Registros únicos
 {|
 !Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
 |-
-|RG|| [0-9]{7} ||string||sim||baixíssma||1234567
+|RG|| [0-9]{7} ||string||sim||baixíssima||1234567
 |-
 |CPF|| [0-9]{11} ||string||sim||baixíssima||12345678901
 |}
@@ -75,9 +77,63 @@
 |Semestre|| [0-9]°||string||sim||baixíssima||8°
 |}
 
-'''[RNO8]''': Semestre atual
+===Informações Zenit===
+
+'''[RNO9]''': Projeto
 {|
 !Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
 |-
-|Semestre|| [0-9]°||string||sim||baixíssima||8°
+|Nome|| [A-z]+||string||sim||baixa||Motor hidráulico
+|-
+|Descrição|| * ||text||não||média||Esse projeto envolve motor.
+|-
+|Gerente|| [A-z]+||string||sim||média||Gustavo Borges
+|}
+
+'''[RN10]''': Atividades de projetos
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Atividade|| [A-z]+||string||sim||baixa||Buscar café
+|-
+|Data de início e termino|| data ||Date||sim||média||25/12;2013
+|-
+|Descrição|| * ||text||não||média||Esse atividade envolve motor.
+|}
+
+'''[RN11]''': Área interna
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Nome|| [A-z]+||string||sim||baixa||Área interna
+|-
+|Descrição|| * ||text||não||média||Essa área envolve motor.
+|-
+|Gestor responsável|| [A-z]+||string||sim||média||Gustavo Borges
+|}
+
+'''[RN12]''': Atividades de assessores
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Atividade|| [A-z]+||string||sim||baixa||Buscar café
+|-
+|Data de início e termino|| data ||Date||sim||média||25/12;2013
+|-
+|Descrição|| * ||text||não||média||Esse atividade envolve motor.
+|-
+|Conclusão|| ||boolean||sim||alta||true
+|}
+
+'''[RN13]''': Minicurso
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Nome|| [A-z]+||string||sim||baixa||Python básico
+|-
+|Membro participante|| [A-z ]+ ||string||sim||média||José Silva
+|-
+|Membro ministrante|| [A-z ]+ ||string||sim||média||José Santos
+|-
+|Carga horária||[0-9]{2}hora(s) ||string||sim||baixíssima||8 hora(s)
 |}
