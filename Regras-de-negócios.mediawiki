@@ -42,3 +42,12 @@
 |-
 |CPF|| [0-9]{11} ||string||sim||baixíssima||12345678901
 |}
+
+===Informações acadêmicas===
+
+'''[RNO5]''': Disciplina
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Nome!![A-z]+!!strimg!!sim!!baixíssima!!Desenho de Software
+|}
