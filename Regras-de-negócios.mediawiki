@@ -51,5 +51,33 @@
 {|
 !Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
 |-
-!Nome!![A-z]+!!string||sim||baixíssima||Desenho de Software
+|Nome|| [A-z]+||string||sim||baixíssima||Desenho de Software
+|}
+
+'''[RNO6]''': Matricula
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Matricula|| [0-9]{2}/[0-9]{7}||string||sim||baixíssima||14/0016813
+|}
+
+'''[RNO7]''': Ano de ingresso na faculdade
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Ano de ingresso|| [0-9]{4}||string||sim||baixíssima||2009
+|}
+
+'''[RNO8]''': Semestre atual
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Semestre|| [0-9]°||string||sim||baixíssima||8°
+|}
+
+'''[RNO8]''': Semestre atual
+{|
+!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
+|-
+|Semestre|| [0-9]°||string||sim||baixíssima||8°
 |}
