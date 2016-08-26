@@ -51,12 +51,5 @@
 {|
 !Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
 |-
-|Nome||[A-z]+||string||sim||baixíssima||Desenho de Software
-|}
-
-'''[RNO5]''': Disciplina
-{|
-!Campo!!Formato(regex)!!Tipo!!Obrigatoriedade!!Mutabilidade!!Exemplo
-|-
-|Nome||[A-z]+ ||string||sim||baixíssma||Desenho de Software
+!Nome!![A-z]+!!string||sim||baixíssima||Desenho de Software
 |}
