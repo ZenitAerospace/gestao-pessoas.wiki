@@ -1,4 +1,12 @@
 
+==Tabela de histórico==
+{|
+!Versão!!Data!!Modificação!!Autor
+|-
+|0.1||26/08/2016||Criando documento de arquitetura||Eduardo Nunes
+|-
+|}
+
 == 1) Introdução ==
 === 1.1) Finalidade ===
 &nbsp;&nbsp;&nbsp;&nbsp;Este documento oferece uma visão geral arquitetural do sistema de gestão de pessoas da empresa júnior Zenit. É utilizado diagramas seguindo os padrões da UML para representar diferentes aspectos do sistema. Portanto, o objetivo deste é documentar as decisões arquiteturais significativas que foram tomadas em relação ao sistema.
