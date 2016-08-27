@@ -49,7 +49,7 @@ figura 01-Organização Zenit
 | **As consequências são:**          | Ineficiência de escolha de membros para os projetos e a desmotivação para realizar certas atividades dos membros. |
 | **Uma solução bem sucedida seria:** | Um sistema que centralizaria as informações dos membros da empresa. |
 
-&nbsp;&nbsp;&nbsp;&nbsp; O principal problema que a empresa deseja solucionar é a ineficiência na gestão de pessoas. Este problema é ocasionado por sub problemas que estão apresentados no diagrama de causa e efeito representado pela figura 01:
+&nbsp;&nbsp;&nbsp;&nbsp; O principal problema que a empresa deseja solucionar é a ineficiência na gestão de pessoas. Este problema é ocasionado por sub problemas que estão apresentados no diagrama de causa e efeito representado pela figura 02:
 
 [[images/fishbone.png]]
 figura 02- fishbone
