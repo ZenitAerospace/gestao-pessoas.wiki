@@ -1,0 +1,52 @@
+=Tabela de histórico=
+{|
+!Versão!!Data!!Descrição
+|-
+|0.1||26/08/2016||Criação do documento
+|-
+|0.2||27/08/2016||Adição da visão geral na introdução
+|-
+|}
+
+=1) Introdução=
+Este documento contém as informações necessárias para compreender as especificações que complementem as funcionalidades do sistema e possibilitem ele de ser executado corretamente.
+==1.1) Finalidade==
+Este documento busca descrever e especificar quais são os requisitos não funcionais relacionados a implementação do software para gestão de pessoas da Zenit Aerospace. Além disso, especificar os intervalos de qualidade para cada um destes requisitos a fim de garantir que o requisito foi alcançado [1].
+==1.2) Escopo==
+Serão especificados os requisitos que são relacionados a garantia que as funcionalidades sejam executadas corretamente. A descrição dos requisitos que garantam qualidade no uso do sistema como a usabilidade, segurança, disponibilidade, manutenção e tecnologias utilizadas [1].
+
+As mudanças na especificações de caso de uso afetam diretamente as definições das funcionalidades, assim como podem influenciar em como os requisitos não-funcionais serão alcançados.
+
+==1.3) Referências==
+[1] '''Descritor de Produtos de Trabalho (Artefato): Especificações Suplementares'''. Disponível em: <http://mds.cultura.gov.br/#core.base_rup/capabilitypatterns/rup_supplementary_specification_828D159B.html?proc=_3ksMAb2kEd6XqdRwPj83gw&path=_3ksMAb2kEd6XqdRwPj83gw,_zIE2g0ogEdqrjq4i3fchvA>. Acessado em: 27 de Agosto de 2016.
+==1.4) Visão Geral==
+Este documento está organizado em tópicos, no qual cada tópico descreve os requisitos não funcionais e seus intervalos de qualidade.
+
+'''Funcionalidades:''' contém as funcionalidades do sistema.
+
+'''Usabilidade:''' define padrões designe de interface que devem ser seguidas para garantir uma boa usabilidade ao usuário final.
+
+'''Privacidade:''' algumas informações são confidênciais e não podem ser vistas por qualquer pessoas.
+
+'''Integridade:''' os dados serão persistidos e estarão disponíveis aos usuários sem serem alterados.
+
+'''Padrões de projeto:''' descrição dos padrões de projeto a serem seguidos.
+
+'''Interface de comunicação:''' conter métodos para obter as informações dos usuários.
+
+'''Compatibilidade:''' define a compatibilidade do software com os browser.
+
+=2) Funcionalidades=
+\#Adicionar os casos de uso e suas breve descrições ( adiconar id do UC )
+=3) Usabilidade=
+Define as métricas e métodos para garantir uma boa usabilidade que deven ser seguidos pelos desenvolvedores
+=4) Privacidade=
+Garante a segurança do software
+=5) Integridade=
+Somente mexe quem pode
+=6) Padrões de projeto=
+Descrição dos padrões de projeto a serem seguidos
+=7) Interface de comunicação=
+Conter métodos para obter as informações dos usuários
+=8) Compatibilidade=
+Define a compatibilidade do software com os browsers
