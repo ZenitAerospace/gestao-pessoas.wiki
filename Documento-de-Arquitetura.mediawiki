@@ -37,7 +37,7 @@ EXPLICAR CADA PARTE
 *View: Camada responsável por exibir as informações, uma interface gráfica de interação com usuário, na qual não tem acesso aos códigos fontes da aplicação.
 *Controller: Camada intermediária responsável por controlar o fluxo de informações entre as demais camadas. Ela controla a lógica em torno do Model, processa as requisições e transmite as respostas que foi processado para a camada View.
 
-COLOCAR IMAGEM REPRESENTANDO O MVC ASTAH
+[[images/MVC_Rails.png]]
 
 ==4) Metas e Restrições de Arquitetura==
 
@@ -45,7 +45,23 @@ FAZER ESTE TÓPICO
 
 ==5) Visão de Casos de Uso==
 
-FAZER ESSE TOPICO
+Logar no sistema
+Caso de Uso que representa a funcionalidade de login no sistema.
+
+Manter cadastro de informações pessoais
+
+
+Manter informações acadêmicas
+
+
+Manter informações internas
+
+
+Manter informações externas
+
+
+Gerenciar permissões
+
 
 ===5.1) Realização de Casos de Uso===
 
