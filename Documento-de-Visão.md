@@ -4,6 +4,7 @@
 | 19/08/2016 | 1.0 | Criação do Documento de visão                   | Eduardo Nunes   |
 | 20/08/2016 | 1.1 | Adição de tópicos da descrição do problema | Matheus Miranda |
 | 24/08/2016 | 1.2 | Revisão do tópico de envolvidos e usuário | Marcelo Ferreira |
+| 27/08/2016 | 1.3 | Revisão do tópico de posicionamento e organização da empresa | Artur Bersan |
 
 ## 1) Introdução
 &nbsp;&nbsp;&nbsp;&nbsp; A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.
