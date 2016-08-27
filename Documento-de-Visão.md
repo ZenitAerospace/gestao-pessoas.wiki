@@ -35,7 +35,13 @@ Este documento foi dividido em seções as quais foram organizadas da seguinte f
 	<p> &nbsp;&nbsp;&nbsp;&nbsp; Tendo em vista tais aspectos, o principal objetivo da solução de software descrita neste documento é auxiliar a empresa no gerenciamento de seus Recursos Humanos. Tal ferramenta influenciará seu processo, possuindo o objetivo de ampliar a qualidade dos serviços prestados pela empresa.</p> 	
 
 
-### 2.2) Descrição do Problema
+### 2.2) Organização da empresa
+<p> &nbsp;&nbsp;&nbsp;&nbsp; O diagrama a seguir representa a organização da empresa:  
+</p>
+[[images/ZenitOrganize.png]]
+figura 01-Organização Zenit
+
+### 2.3) Descrição do Problema
 
 | O problema da empresa é:           | Ineficiência na gestão  |
 |---|---| 
@@ -46,9 +52,9 @@ Este documento foi dividido em seções as quais foram organizadas da seguinte f
 &nbsp;&nbsp;&nbsp;&nbsp; O principal problema que a empresa deseja solucionar é a ineficiência na gestão de pessoas. Este problema é ocasionado por sub problemas que estão apresentados no diagrama de causa e efeito representado pela figura 01:
 
 [[images/fishbone.png]]
-figura 01- fishbone
+figura 02- fishbone
 
-### 2.2.1) Subdivisões do problema
+### 2.3.1) Subdivisões do problema
 Nesse tópico será descrita as subdivisões do problema de ineficiência na gestão de pessoas.
 
 #### Motivação dos membros
@@ -67,7 +73,7 @@ Nesse tópico será descrita as subdivisões do problema de ineficiência na ges
 <p> &nbsp;&nbsp;&nbsp;&nbsp; O não cumprimento de horários é ocasionado por vários fatores, entre eles a falta de motivação dos membros, a sobre carga com outras atividades fora da empresa e o monitoramento ineficiente de presença, atrapalhando assim, o desempenho dos membros nas atividades designadas a eles.
 Atualmente, a empresa tem uma lista de presença em papel, nela os membros assinam seu nome, todos os dias que foram trabalhados. Sendo que, ninguém monitora se isso ocorre ou não, e muitas das vezes eles esquecem de preenchê-la, com isso conclui-se que estes membros não estão cumprindo com suas obrigações. </p>
 
-###2.2.2) Solução
+###2.3.2) Solução
 <p> &nbsp;&nbsp;&nbsp;&nbsp; Esse tópico trata das soluções adotadas para cada subproblema descrito no tópico anterior, analisando os problemas que serão solucionados pelo sistema em questão.
 Motivação dos membros <p>
 <p> &nbsp;&nbsp;&nbsp;&nbsp; O gestor de pessoas tem um processo desenhado que  ajuda a entender quais as motivações dos assessores e bonifica quem cumpre com os critérios a serem definidos por ele, resolvendo em tese, todos os derivados desse problema apresentado na Figura 01. Por conseguinte, ao considerar que o problema possui uma solução completa definida por um processo, este produto o automatizará. </p>
@@ -82,7 +88,7 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 #### Não cumprimento de horários
 <p> &nbsp;&nbsp;&nbsp;&nbsp; Como o problema de não cumprimento de horário, é relacionado também a sobre carga dos alunos com o outras atividades, essa parte do problema não terá uma solução em software. Sendo assim, será tratado apenas a ineficiência na lista de presença com uma lista de presença digital cuja assinatura é feita de forma automática, gerando uma visualização gráfica da assiduidade, eliminando a parte do problema do membro esquecer de assinar ou simplesmente, algum membro assinar por outro, com possibilidade de alertar para o gesto de pessoas caso hajam muitas faltas de um membro. </p>
 
-### 2.2.3) Beneficiados da solução
+### 2.3.3) Beneficiados da solução
 #### O gestor de pessoas
 <p> &nbsp;&nbsp;&nbsp;&nbsp; A solução proposta, está focada em facilitar o processo do gestor de pessoas da Zenit, proporcionando a este a automatização dessas atividades tornando-as mais eficientes e eficaz, aumentando assim, sua produtividade.</p> 
 #### Os gestores
