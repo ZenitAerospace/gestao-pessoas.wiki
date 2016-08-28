@@ -1,10 +1,10 @@
-
-==Tabela de histórico==
+=Tabela de histórico=
 {|
 !Data!!Versão!!Modificação!!Autor
 |-
 |26/08/2016||0.1||Criando documento de arquitetura||Eduardo Nunes
 |-
+|28/08/2016||0.2||Edição visão geral, principais pacotes da arquitetura, metas e restrições ||Marcelo Ferreira
 |}
 
 = 1) Introdução =
@@ -19,15 +19,13 @@
 
 FAZER ESSE TÓPICO
 
-=2) Visão geral= 
+==1.4) Visão geral==
 Este documento será apresentado da seguinte forma:
-*Introdução;
-*Representação da Arquitetura;
-*Metas e Restrições de Arquitetura;
-*Visão de Casos de Uso;
-*Visão Logica;
 
-EXPLICAR CADA PARTE
+*Representação da Arquitetura: descreve a arquitetura do projeto e detalha usas características.
+*Metas e Restrições de Arquitetura: apresenta os fatores que limitam ou impõe condições sobre o software que impactam diretamente na escolha da arquitetura.
+*Visão de Casos de Uso: diagrama com a visão geral dos casos de uso que representam a funcionalidade.
+*Visão Logica: indica todos os pacotes, módulos externos e como estes se integraram.
 
 =3)  Representação da Arquitetura= 
 
@@ -41,66 +39,76 @@ EXPLICAR CADA PARTE
 
 =4) Metas e Restrições de Arquitetura=
 
--Aplicação disponível 24 horas, 6 dias por semana.
+* A aplicação ficará disponível no mínimo 24 horas, de segunda a sábado (6 dias por semana).
+* A linguagem de programação utilizada será o ruby versão 2.3.1 ou maior.
+* O framework utilizado é o Rails versão 4.2.6 ou superior.
+* Deve haver pontos de terminação para que outros sistemas consigam fazer requisições e obter os dados.
 
 =5) Visão de Casos de Uso=
 
-==Logar no sistema==
-
+'''Logar no sistema: '''
 Caso de Uso que representa a funcionalidade de login no sistema.
 
-==Manter cadastro de informações pessoais==
-
+'''Manter cadastro de informações pessoais: '''
 Esse caso de uso representa as funcionalidades que permitem ao usuário criar, remover, editar e visualizar informações pessoais.
 
-==Manter informações acadêmicas==
-
+'''Manter informações acadêmicas: '''
 Esse caso de uso permite que o usuário possa criar, editar, e visualizar suas informações acadêmicas, de modo que o gestor possa definir tarefas adequadas a cada usuário.
 
-==Ver disciplinas==
-
+'''Ver disciplinas: '''
 Caso de uso que permite que os usuário possam ver as disciplinas cadastradas pelo gestor.
 
-==Administrar disciplinas==
-
+'''Administrar disciplinas: '''
 Caso de uso que permite que o gestor possa cadastrar, remover e editar disciplinas no sistema.
 
-==Manter informações internas==
+'''Manter informações internas: '''
 Caso de uso que permite que o gestor possa acompanhar o desenvolvimento das atividades por parte dos funcionários, a fim de ficar ciente do desempenho deles dentro da empresa.
 
-==Manter informações externas==
+'''Manter informações externas: '''
 Caso de uso que permite que o gestor possa ter acesso à todas as informações à respeito de experiências externas do membros, em relação à cursos, projetos realizados ou que já participou, e áreas de interesse.
 
-==Gerenciar permissões==
-
+'''Gerenciar permissões: '''
 Caso de uso que permite que o Gestor de Pessoas possa alterar as pemissões de cada usuário do sistema, definindo assim que papel este possui e quais ações ele pode realizar.
 
-===5.1) Realização de Casos de Uso===
+==5.1) Realização de Casos de Uso==
 
 ==6) Visão lógica==
-
-===6.1) Visão geral===
+==6.1) Visão geral==
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para o desenvolvimento deste projeto, está sendo utilizado o Ruby on Rails, este já demonstra um tipo de arquitetura característico que é gerado por esse framework. 
 
+'''Pacote app'''
+
 &nbsp;&nbsp;&nbsp;&nbsp;Dentro do pacote app, nota se que é empregado o padrão MVC, sendo utilizados os pacotes model, view e controller. O pacote model, é composto pelas classes que possuem a função de modelagem dos dados, e pode conter também algumas regras de negócio. No pacote view, é onde estão as classes principais de interação com o usuário. Já no pacote controller, estão as classes que controlam o funcionamento geral da aplicação,possíveis regras de negócio e a interação entre as classes da view e da model.
+
+'''Pacote db'''
 
 &nbsp;&nbsp;&nbsp;&nbsp;No pacote db, estão os pacotes e classes que possuem a função de criar as tabelas do bancos de dados da aplicação. No pacote migrate estão as classes que funcionam como um modelo para as tabelas de armazenamento de informações.
 
+'''Pacote spec'''
+
 &nbsp;&nbsp;&nbsp;&nbsp;O pacote tests, contém um conjunto de classes para realizar testes unitários das classes do pacote controller, e garantir que estas cumprem o objetivo para que foram codificadas.
+
+'''Pacote config'''
 
 &nbsp;&nbsp;&nbsp;&nbsp;O pacote config contém os arquivos responsáveis por configurar aspectos relevantes da aplicação nos seus diferentes estágios: produção, teste e desenvolvimento.
                   
-==7) Pacotes de Design Significativos do Ponto de Vista da Arquitetura ==   
+=7) Pacotes de Design Significativos do Ponto de Vista da Arquitetura=
 
-===7.1.1) Pacote app===
+==7.1) Pacote app==
 Pacote responsável por todo código da aplicação, é composta pelos principais pacotes abaixo:
 
-===7.1.2) Model===
+===7.1.1) Model===
 &nbsp;&nbsp;&nbsp;&nbsp;Pacote que contém as classes responsáveis pelo controle de dados, também sendo responsável pela obtenção de dados e pela sua conversão. Inicialmente a model aparenta apenas ser as camadas de interação com o bancos de dados, porém eles representam os principais conceitos da implementação.
 
-===7.1.3) View===
+===7.1.2) View===
 &nbsp;&nbsp;&nbsp;&nbsp;Este pacote possui a funcionalidade de apresentar os dados já modelados, engloba os pacotes que contém as classes responsáveis pela interação com o usuário, de forma a gerar uma interface com este.
 
-===7.1.4) Controller===
+===7.1.3) Controller===
 &nbsp;&nbsp;&nbsp;&nbsp;Este pacote que contém as classes responsáveis por fazer a interação entre os pacotes Model e View. Elas são como gerentes da aplicação, respondem as requisições feitas pelos usuários na interface aos objetos do modelo, estruturas de dados. Neste pacote está embutido as lógicas da aplicação e as regras de negócio. 
+
+===7.1.4) Helper===
+&nbsp;&nbsp;&nbsp;&nbsp;Este pacote contém as classes que auxiliam o pacote view, de forma que este tenha a menor quantidade de código executável, mantendo a coerência com o padrão arquitetural escolhido, MVC. Dessa forma, este pacote não deverá fazer comunicação com banco de dados nem processamento de dados.
+
+==7.2) Pacote Lib==
+&nbsp;&nbsp;&nbsp;&nbsp;Como as controllers são responsáveis por processar as requisições dos usuários e fazer a ponte entre a camada model e view, este pacote serve para armazenar códigos que auxiliem o processamento das controllers. Além do código para auxilio das ''controllers'', pode conter código para bibliotecas externas que foram adicionadas ao projeto.
