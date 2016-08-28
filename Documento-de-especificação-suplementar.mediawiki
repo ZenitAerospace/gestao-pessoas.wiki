@@ -5,6 +5,9 @@
 |0.1||26/08/2016||Criação do documento
 |-
 |0.2||27/08/2016||Adição da visão geral na introdução, interface de comunicação e privacidade
+|-
+|0.3||28/08/2016||Adição de compatibilidade, padrões de projeto e integridade
+|-
 |}
 
 =1) Introdução=
@@ -44,9 +47,11 @@ Somente usuários com nível de autorização suficiente podem visualizar inform
 
 Deve ser possível identificar as pessoas que fizeram pedido de visualização da informação pelo log do sistema e limitar o número de usuários que possuem acesso ao dado.
 =5) Integridade=
-Os
+Os dados fornecidos pelo cliente por meio de formulários de cadastro de alguma informação, devem ser persistidos em memória não volátil.
+'''Formulários:''' informações inseridas pelo usuário, que serão persistidas, devem conter um validador para evitar que dados incorretos sejam inseridos.
 =6) Padrões de projeto=
-Descrição dos padrões de projeto a serem seguidos
+==Arquitetural==
+'''MVC:''' O padrão arquitetural baseado em camadas o Model-View-Controller. O código deve ficar estruturado em pacotes de forma que o padrão seja obedecido.
 =7) Interface de comunicação=
 O software deve possuir uma interface de comunicação para garantir que seja possível obter as informações disponíveis no sistema por meio de requisições HTTP, desde que contenha a devida autenticação.
 Os dois padrões de dados adotados para a comunicação serão os formatos:
@@ -55,4 +60,6 @@ Os dois padrões de dados adotados para a comunicação serão os formatos:
 
 '''json:''' contém os dados dos objetos desejados serializados no formato json.
 =8) Compatibilidade=
-Define a compatibilidade do software com os browsers
+Deve ter compatibilidade com os navegadores de internet para computador da mozilla firefox Versão 48.0 (64-bit), google chrome versão 46.0 (64-bit).
+
+Deve possuir compatibilidade com browser de dispositivos móveis que possuem o sistema operacional Android 4.4 ou superior, browser Google chrome versão 28.0 ou superior.
