@@ -25,7 +25,7 @@ FA1 - Não há disciplinas cadastradas.<br />
 FA2 - Assessor realiza uma busca por uma determinada disciplina.
 # Sistema busca pela disciplina.
 # Usuário seleciona a disciplina desejada.
-# Sistema adiciona a disciplina à grade horária do usupario.
+# Sistema adiciona a disciplina à grade horária do usuário.
 # Caso de uso é encerrado.
 ----
 FA3 - Assessor seleciona a opção de excluir uma disciplina de sua grade.
