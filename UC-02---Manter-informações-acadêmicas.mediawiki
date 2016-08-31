@@ -1,0 +1,50 @@
+=Histórico de versão=
+{|
+!Data!!Versão!!Descrição!!Autor
+|-
+|30/08/2016||1.0||Criação do caso de uso||Marcelo Ferreira
+|-
+|}
+=UC 01 - Manter informações acadêmicas=
+==Descrição==
+Adicionar, alterar realizadas pelo membro e visualizar as informações de qualquer membro no perfil.
+==Atores==
+* Assessor (principal)
+* Gestor de pessoas
+* Gestor
+==Fluxo de eventos==
+===Fluxo principal===
+# Assessor seleciona opção informações acadêmicas.
+# Sistema carrega informações do perfil acadêmico. [FA1]
+# Ator vê as informações e o caso de uso se encerra. [FA2]
+===Fluxo alternativo===
+FA1 - Informações não cadastradas.
+# Sistema redireciona para formulário de cadastro. [FA3]
+# Assessor insere as informações.
+# Sistema verifica as informações. [FA4]
+# Sistema salva os dados.
+# Volta para passo 2 do Fluxo principal.
+----
+FA2 - Editar informações.
+# Sistema monta formulário com dados do perfil. [FA3]
+# Assessor modifica as informações.
+# Sistema verifica as informações. [FA4]
+# Sistema salva os dados.
+# Volta para passo 2 do Fluxo principal.
+----
+FA3 - Não é o usuário com permissão.
+
+:Não é o perfil acadêmico do próprio ator, ou não possui atribuições de Gestor. O sistema retorna as informações acadêmicas e o caso de uso se encerra.
+----
+FA4 - Formulário inválido
+# Sistema retorna mensagem de erro com os campos que contém erro.
+# Assessor corrige as informações.
+# Retorna ao passo que iniciou esse fluxo alternativo.
+----
+FA5 - Cancelamento
+
+:Em qualquer momento, o assessor poderá sair para outra página, dessa forma informações que não foram salvas serão perdidas.
+==Pré-condições==
+Não há.
+==Pós-condições==
+Informações acadêmicas inseridas ou alteradas.
