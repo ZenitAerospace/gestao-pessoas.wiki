@@ -1,0 +1,43 @@
+=Histórico de versão=
+{|
+!Data!!Versão!!Descrição!!Autor
+|-
+|30/08/2016||1.0||Criação do caso de uso||Matheus Miranda
+|-
+|}
+=UC 03 - Inserir Grade Horária=
+==Descrição==
+Adicionar e atualizar a grade horária do respectivo semestre, com os dados das disciplinas que cada membro está cursando. 
+==Atores==
+* Assessor
+==Fluxo de eventos==
+===Fluxo principal===
+# Assessor selecionar a opção de Definir Grade Horária.
+# Sistema busca todas disciplinas já cadastradas. [FA1]
+# Assessor seleciona as disciplinas que deseja inserir em sua configuração atual de grade horária. [FA2,FA3]
+# Sistema adiciona os dados relacionados às disciplinas à grade do membro.
+# Caso de uso é encerrado.
+
+===Fluxo alternativo===
+FA1 - Não há disciplinas cadastradas.<br />
+:Caso não exista nenhuma disciplina cadastrada, aparecerá uma mensagem de indicação para o usuário.
+-----
+FA2 - Assessor realiza uma busca por uma determinada disciplina.
+# Sistema busca pela disciplina.
+# Usuário seleciona a disciplina desejada.
+# Sistema adiciona a disciplina à grade horária do usupario.
+# Caso de uso é encerrado.
+----
+FA3 - Assessor seleciona a opção de excluir uma disciplina de sua grade.
+# O sistema exibe uma mensagem de confirmação.
+# Acessor confirma a ação.
+# Sistema remove a disciplina da grade horária do usuário.
+# Caso de uso é encerrado.
+----
+FA5 - Cancelamento
+<br />
+:Em qualquer momento, o assessor poderá sair para outra página, dessa forma, informações que não foram salvas serão perdidas.
+==Pré-condições==
+O usuário deve estar logado no sistema.
+==Pós-condições==
+Grade horária do usuário atualizada.
