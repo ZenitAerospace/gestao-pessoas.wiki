@@ -4,6 +4,7 @@
 
 * [[Modelo de domínio]]
 * [[Regras de negócios]]
+* [[Glossário]]
 ----
 '''Projeto e planejamento'''
 * [[Plano de iteração]]
