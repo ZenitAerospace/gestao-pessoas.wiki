@@ -1,0 +1,52 @@
+=Histórico de versão=
+{|
+!Data!!Versão!!Descrição!!Autor
+|-
+|30/08/2016||1.0||Criação do caso de uso||Marcelo Ferreira
+|-
+|}
+=UC 01 - Administrar disciplinas=
+==Descrição==
+Adicionar, alterar e excluir as disciplinas disponíveis na faculdade para os demais membros adicionarem aos seus perfis.
+==Atores==
+* Gestor de pessoas (principal)
+* Gestor
+==Fluxo de eventos==
+===Fluxo principal===
+# Gestor de pessoas seleciona opção disciplinas.
+# Sistema busca todas disciplinas já cadastradas. [FA1]
+# Gestor de pessoas seleciona adicionar uma nova disciplina [FA2,FA3]
+# Gestor de pessoas adiciona informações da disciplina.
+# Sistema verifica as informações e salva os dados. [FA4]
+# Sistema busca todas as disciplinas já cadastradas e redireciona a listagem de disciplinas. [FA1]
+# Caso de uso é encerrado.
+
+===Fluxo alternativo===
+FA1 - Não há disciplinas cadastradas.<br />
+:Caso não exista nenhuma disciplina cadastrada, aparecerá uma mensage indicando isso para o usuário.
+-----
+FA2 - Gestor de pessoas seleciona editar uma disciplina.
+# Sistema busca informações da disciplina.
+# Usuário altera as informações desejadas.
+# Sistema verifica as informações e salva as modificações [FA4]
+# Sistema busca informações das disciplinas cadastradas e redireciona para a listagem de disciplinas. [FA1]
+# Caso de uso é encerrado.
+----
+FA3 - Gestor de pessoas seleciona excluir uma disciplina.
+# O sistema exibe mensagem de confirmação.
+# Gestor de pessoas confirma a ação.
+# Sistema remove a disciplina.
+# Caso de uso é encerrado.
+----
+FA4 - Informações inválidas
+# Sistema envia mensagem contendo quais informações estão erradas e o porquê.
+# Usuário re-insere as informações corretas.
+# Volta para o passo em que é feita a verificação.
+----
+FA5 - Cancelamento
+<br />
+:Em qualquer momento, o gestor de pessoas poderá sair para outra página, dessa forma informações que não foram salvas serão perdidas.
+==Pré-condições==
+Não há.
+==Pós-condições==
+Dados das disciplinas alteradas.
