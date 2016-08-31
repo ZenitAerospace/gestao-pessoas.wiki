@@ -5,6 +5,8 @@
 |26/08/2016||0.1||Criando documento de arquitetura||Eduardo Nunes
 |-
 |28/08/2016||0.2||Edição visão geral, principais pacotes da arquitetura, metas e restrições ||Marcelo Ferreira
+|-
+|29/08/2016||0.3||Edição visão dos Casos de Uso, metas e restrições, e representação da arquitetura||Eduardo Nunes
 |}
 
 = 1) Introdução =
