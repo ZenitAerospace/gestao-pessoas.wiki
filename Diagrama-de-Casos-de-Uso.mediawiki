@@ -1,0 +1,12 @@
+=Histórico de versão=
+{|
+!Data!!Versão!!Descrição!!Autor
+|-
+|25/08/2016||1.0||Criação do diagrama||Matheus Miranda
+|-
+|30/08/2016||1.0||Priorização de casos de uso||Matheus Miranda e Marcelo Herton
+|-
+|}
+
+[[images/UseCase Diagram 1.2.png]]
+UseCase Diagram 1.0
