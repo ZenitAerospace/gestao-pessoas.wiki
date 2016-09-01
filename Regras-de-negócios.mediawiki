@@ -4,7 +4,7 @@
 |-
 |22/08/2016||0.1||Adicionado campos para informações pessoais||Artur Bersan e Marcelo Ferreira
 |-
-|24/08/2016|0.2|24/08/2016||Adicionado campos de exemplo||Marcelo Ferreira
+|24/08/2016||0.2||Adicionado campos de exemplo||Marcelo Ferreira
 |-
 |25/08/2016||0.3||Adicionado informações acadêmicas||Artur Bersan
 |-
@@ -122,7 +122,7 @@
 |-
 |Descrição|| * ||text||não||média||Esse atividade envolve motor.
 |-
-|Conclusão|| ||boolean||sim||alta||true
+|Conclusão|| * ||boolean||sim||alta||true
 |}
 
 '''[RN13]''': Minicurso
