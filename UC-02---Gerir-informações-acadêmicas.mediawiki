@@ -5,9 +5,9 @@
 |30/08/2016||1.0||Criação do caso de uso||Marcelo Ferreira
 |-
 |}
-=UC 02 - Manter informações acadêmicas=
+=UC 02 - Gerir informações acadêmicas=
 ==Descrição==
-Adicionar, alterar realizadas pelo membro e visualizar as informações de qualquer membro no perfil.
+Adicionar, alterar informações de matrícula do membro,semestre de ingresso na UnB, semestre atual, grade horária atual, disciplinas já cursadas e que já foram prestadas monitorias, inseridas pelo membro e visualizar as informações acadêmicas de qualquer membro no perfil.
 ==Atores==
 * Assessor (principal)
 * Gestor de pessoas
