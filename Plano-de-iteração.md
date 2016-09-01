@@ -6,7 +6,7 @@
 | Atividade  | Descrição  | Responsável | Anexo do documento |
 |---|---|---|---|---|
 | Definir tema de projeto | Realizar reunião para brainstorming de temas e analisar as possibildades | Equipe | -| 
-|Documento de Visão |Estabelecer uma visão clara a respeito do projeto | Eduardo Nunes / Matheus Miranda |-| 
+|Documento de Visão |Estabelecer uma visão clara a respeito do projeto | Eduardo Nunes / Matheus Miranda |      [https://github.com/ZenitAerospace/gestao-pessoas/wiki/Documento-de-Vis%C3%A3o Documento de Visão] | 
 |Documento de Arquitetura | Obter uma visão geral da arquitetura do projeto | Artur Bersan / Marcelo|-| 
 |Modelo de caso de uso| Descrever as funcionalidades para o sistema| Matheus Miranda / Marcelo Herton|-|
 |Folha de estilo| Definir um padrão de codificação| Matheus Miranda | - |
