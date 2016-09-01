@@ -17,6 +17,7 @@
 * [[Diagrama de casos de uso]]
 * [[UC-01---Manter-disciplinas]]
 * [[UC-02---Administrar-informações acadêmicas]]
+* [[UC-03-Inserir-Grade-Horária]]
 ----
 '''Implementação'''
 * [[Folha de estilo]]
