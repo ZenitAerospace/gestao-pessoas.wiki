@@ -7,7 +7,7 @@
 |}
 =UC 01 - Administrar disciplinas=
 ==Descrição==
-Adicionar, alterar e excluir as disciplinas disponíveis na faculdade para os demais membros adicionarem aos seus perfis.
+Adicionar, alterar,visualizar e excluir as disciplinas disponíveis na faculdade para os demais membros adicionarem aos seus perfis.
 ==Atores==
 * Gestor de pessoas (principal)
 * Gestor
