@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|---|
 | 22/08/2016 | 0.1 | Criação do plano de iteração | Eduardo Nunes |
+| 22/08/2016 | 0.2 | Add links para os respectivos documentos | Eduardo Nunes |
 
 | Atividade  | Descrição  | Responsável | Anexo do documento |
 |---|---|---|---|---|
