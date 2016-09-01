@@ -20,7 +20,7 @@ Serão especificados os requisitos que são relacionados a garantia que as funci
 As mudanças na especificações de caso de uso afetam diretamente as definições das funcionalidades, assim como podem influenciar em como os requisitos não-funcionais serão alcançados.
 
 ==1.3) Referências==
-[1] '''Descritor de Produtos de Trabalho (Artefato): Especificações Suplementares'''. Disponível em: <http://mds.cultura.gov.br/#core.base_rup/capabilitypatterns/rup_supplementary_specification_828D159B.html?proc=_3ksMAb2kEd6XqdRwPj83gw&path=_3ksMAb2kEd6XqdRwPj83gw,_zIE2g0ogEdqrjq4i3fchvA>. Acessado em: 27 de Agosto de 2016.
+[1] '''Descritor de Produtos de Trabalho (Artefato): Especificações Suplementares'''. Disponível em: [http://mds.cultura.gov.br/#core.base_rup/capabilitypatterns/rup_supplementary_specification_828D159B.html?proc=_3ksMAb2kEd6XqdRwPj83gw&path=_3ksMAb2kEd6XqdRwPj83gw,_zIE2g0ogEdqrjq4i3fchvA Especificações Suplementares]. Acessado em: 27 de Agosto de 2016.
 ==1.4) Visão Geral==
 Este documento está organizado em tópicos, no qual cada tópico descreve os requisitos não funcionais e seus intervalos de qualidade.
 
