@@ -3,6 +3,8 @@
 !Data!!Versão!!Descrição!!Autor
 |-
 |31/08/2016||0.2||Adição dos termos comuns a equipe de desenvolvimento e gestão||Marcelo Ferreira
+|-
+|01/09/2016||1.0||Mini cursos adicionado, revisão dos demais termos||Marcelo Ferreira
 |}
 =Introdução=
 ==Escopo==
@@ -25,4 +27,6 @@ Por trazer termos técnicos de todos os ''stakeholders'', este documento está d
 
 '''GP:''' gestor de pessoas
 ==M==
+'''Minicurso:''' treinamento fornecido por membros da própria empresa júnior para interessados, compartilhando conhecimento dentro da organização.
+
 '''MVC:''' Model-View-Controller, padrão arquitetural utilizado para produzir o software.
