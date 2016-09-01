@@ -11,6 +11,7 @@
 * [[Documento de visão]]
 * [[Documento de especificação suplementar]]
 * [[Documento de arquitetura]]
+* [[Diagrama de sequência do sistema]]
 ----
 '''Casos de uso'''
 * [[Diagrama de casos de uso]]
@@ -19,3 +20,4 @@
 ----
 '''Implementação'''
 * [[Folha de estilo]]
+* [[Diagrama de classes]]
