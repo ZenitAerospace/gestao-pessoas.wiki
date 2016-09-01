@@ -1,0 +1,13 @@
+=Tabela de histórico=
+{|
+!Data!!versão!!Descrição!!Autor
+|-
+|31/08/2016||1.0||Criação do diagrama para 2 perfis
+|-
+|}
+
+=Diagramas de sistema=
+==Perfil assessor==
+[[images/seq_assessor.jpg]]
+==Perfil gestor de pessoas==
+[[images/seq_personal_manager.jpg]]
