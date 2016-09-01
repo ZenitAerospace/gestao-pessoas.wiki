@@ -5,7 +5,7 @@
 | 20/08/2016 | 1.1 | Adição de tópicos da descrição do problema | Matheus Miranda |
 | 24/08/2016 | 1.2 | Revisão do tópico de envolvidos e usuário | Marcelo Ferreira |
 | 27/08/2016 | 1.3 | Revisão do tópico de posicionamento e organização da empresa | Artur Bersan |
-
+| 30/08/2016 | 1.4 | Adição de casos de usos | Eduardo Nunes |
 ## 1) Introdução
 &nbsp;&nbsp;&nbsp;&nbsp; A finalidade deste documento é facilitar o desenvolvimento do projeto, tornando os objetivos e características deste mais claros, para que todos os envolvidos no projeto possam visualizar a aplicação da gestão de pessoas da Zenit da mesma forma.
 
@@ -121,15 +121,16 @@ O gestor salva um perfil ideal e o atual de um assessor e atualiza as informaç�
 ####4.1) Requisitos Funcionais
 | Funcionalidade  | Descrição  |
 |---|---|
-| **Manter informações acadêmicas** | Os membros da empresa precisam inserir e manter atualizada suas informações acadêmicas, para permitir à empresa conhecê-los. |
-| **Manter informações profissionais** | Os membros da empresa precisam inserir e manter atualizada suas informações profissionais, para permitir à empresa conhecê-los. |
-| **Manter informações de participações em projetos** | Os membros da empresa precisam inserir e manter atualizada suas informações relativas aos projetos da faculdade e da própria Zenit, para permitir à empresa conhecê-los.|
-| **Manter informações pessoais** | Os membros da empresa precisam inserir e manter atualizada suas informações relativas aos dados pessoais, para permitir à empresa conhecê-los.|
+| **Administrar informações acadêmicas** | Os membros da empresa precisam inserir e manter atualizada suas informações acadêmicas, para permitir à empresa conhecê-los. |
+| **Administrar informações profissionais** | Os membros da empresa precisam inserir e manter atualizada suas informações profissionais, para permitir à empresa conhecê-los. |
+| **Administrar informações de participações em projetos** | Os membros da empresa precisam inserir e manter atualizada suas informações relativas aos projetos da faculdade e da própria Zenit, para permitir à empresa conhecê-los.|
+| **Administrar informações pessoais** | Os membros da empresa precisam inserir e manter atualizada suas informações relativas aos dados pessoais, para permitir à empresa conhecê-los.|
 | **Gerenciamento de perfis profissionais** | Os gestores precisam inserir o perfil dos assessores para poder acompanhar a evolução do perfil deles até o ideal.|
 |**Acompanhamento motivacional dos membros** | O gestor de pessoas quer saber o quanto os funcionários tiveram de desempenho baseados nos critérios pontuados por ele, para poder bonificar, com o prêmio escolhido pelos próprios funcionários, os que obtiveram maior desempenho. |
 | **Suporte ao acompanhamento dos gestores** | Os gestores da Zenit querem ter acesso as informações dos membros e poder notificar ao gestor de pessoas os membros que não estejam bem. | 
-| **Acompanhamento de presença** | Responsável por gerenciar o quadro de horários dos membros da empresa, com a geração de um relatório de presença, a fim de identificar membros não assíduos |
-
+| **Acompanhamento de presença** | Responsável por gerenciar o quadro de horários dos membros da empresa, com a geração de um relatório de presença, a fim de identificar membros não assíduos. |
+| **Inserir grade horária** |  Adicionar e atualizar a grade horária do respectivo semestre, com os dados das disciplinas que cada membro está cursando.|
+| **Manter disciplinas** |  Adicionar, alterar,visualizar e excluir as disciplinas disponíveis na faculdade para os demais membros adicionarem aos seus perfis.|
 
 #### 4.2) Requisitos não funcionais
 |Nome | Descrição|
