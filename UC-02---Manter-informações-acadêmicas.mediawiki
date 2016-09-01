@@ -5,7 +5,7 @@
 |30/08/2016||1.0||Criação do caso de uso||Marcelo Ferreira
 |-
 |}
-=UC 01 - Manter informações acadêmicas=
+=UC 02 - Manter informações acadêmicas=
 ==Descrição==
 Adicionar, alterar realizadas pelo membro e visualizar as informações de qualquer membro no perfil.
 ==Atores==
