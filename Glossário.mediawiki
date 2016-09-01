@@ -1,0 +1,28 @@
+=Tabela de histórico=
+{|
+!Data!!Versão!!Descrição!!Autor
+|-
+|31/08/2016||0.2||Adição dos termos comuns a equipe de desenvolvimento e gestão||Marcelo Ferreira
+|}
+=Introdução=
+==Escopo==
+Este documento trata dos termos técnicos que existem no projeto, utilizados no documento de visão, arquitetura, modelo de domínio. Além disso, trás os termos comuns ao vocabulário do domínio do cliente que serão utilizados por eles para descrever bem suas atividades, entidades e tarefas.
+==Finalidade==
+Por trazer termos técnicos de todos os ''stakeholders'', este documento está disponível para diminuir as dificuldades de comunicação entre todos os ''stakeholders'' do projeto, de forma que seja possível estabelecer uma boa comunicação entre todas as partes.
+=Glossário=
+==A==
+'''Atividades internas:''' é a forma como são chamadas as tarefas desempenhadas pelos acessores para dentro da própria organização, como projetos e para as diretorias.
+
+'''Atividades externas:''' é a forma como são chamadas as tarefas desempenhadas pelos membros da empresa, em projetos, seminários, projetos de extenção, trabalho, estágio fora da empresa.
+
+'''Ator:''' representação do perfil de um usuário que terá ações sobre o sistema.
+==C==
+'''Caso de uso:''' representação de um fluxo que o software irá seguir, geralmente representam funcionalidades em linguagem natural.
+==D==
+'''Diretoria:''' entidade de divisão dentro da própria empresa, para separar responsabilidades e funçõoes específicas. (e.g. diretoria de projetos, diretoria de gestão de pessoas).
+==G==
+'''Gestor:''' membro da empresa que possui a responsabilidade por uma das diretorias.
+
+'''GP:''' gestor de pessoas
+==M==
+'''MVC:''' Model-View-Controller, padrão arquitetural utilizado para produzir o software.
