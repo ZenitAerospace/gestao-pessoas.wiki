@@ -11,10 +11,13 @@
 * [[Documento de visão]]
 * [[Documento de especificação suplementar]]
 * [[Documento de arquitetura]]
+----
+'''Sistema'''
+* [[Diagrama de casos de uso]]
 * [[Diagrama de sequência do sistema]]
+* [[Contrato de operações]]
 ----
 '''Casos de uso'''
-* [[Diagrama de casos de uso]]
 * [[UC-01---Manter-disciplinas]]
 * [[UC-02---Administrar-informações acadêmicas]]
 * [[UC-03-Inserir-Grade-Horária]]
