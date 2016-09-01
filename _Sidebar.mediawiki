@@ -16,7 +16,7 @@
 '''Casos de uso'''
 * [[Diagrama de casos de uso]]
 * [[UC-01---Administrar-disciplinas]]
-* [[UC-02---Manter-informações acadêmicas]]
+* [[UC-02---Gerir-informações acadêmicas]]
 ----
 '''Implementação'''
 * [[Folha de estilo]]
