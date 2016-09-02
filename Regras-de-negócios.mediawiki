@@ -1,14 +1,14 @@
 ==Tabela de histórico==
 {|
-!Data!!Versão!!Modificação!!Autor
+!Data!!Versão!!Modificação
 |-
-|22/08/2016||0.1||Adicionado campos para informações pessoais||Artur Bersan e Marcelo Ferreira
+|22/08/2016||0.1||Adicionado campos para informações pessoais
 |-
-|24/08/2016||0.2||Adicionado campos de exemplo||Marcelo Ferreira
+|24/08/2016||0.2||Adicionado campos de exemplo
 |-
-|25/08/2016||0.3||Adicionado informações acadêmicas||Artur Bersan
+|25/08/2016||0.3||Adicionado informações acadêmicas
 |-
-||25/08/2016||0.4||Adicionado informações da Zenit||Artur Bersan
+||25/08/2016||0.4||Adicionado informações da Zenit
 |}
 
 ==Regras de negócios==
