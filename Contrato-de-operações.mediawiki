@@ -2,9 +2,9 @@
 {|
 !Data!!Versão!!Descrição!!Autor
 |-
-|31/08/2016||0.1||Adiconados contrato para principais ações do assessor||Marcelo Ferreira
+|31/08/2016||0.1||Adiconados contrato para principais ações do assessor
 |-
-|01/09/2016||0.2||Adicionados contrato para modificar perfil de membros||Marcelo Ferreira
+|01/09/2016||0.2||Adicionados contrato para modificar perfil de membros
 |}
 =Contratos=
 {|
