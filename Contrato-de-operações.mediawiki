@@ -1,6 +1,6 @@
 =Tabela de histórico=
 {|
-!Data!!Versão!!Descrição!!Autor
+!Data!!Versão!!Descrição
 |-
 |31/08/2016||0.1||Adiconados contrato para principais ações do assessor
 |-
