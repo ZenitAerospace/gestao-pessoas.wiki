@@ -1,8 +1,8 @@
 =Tabela de histórico=
 {|
-!Data!!versão!!Descrição!!Autor
+!Data!!versão!!Descrição
 |-
-|31/08/2016||1.0||Criação do diagrama para 2 perfis||Marcelo Ferreira e Artur Bersan
+|31/08/2016||1.0||Criação do diagrama para 2 perfis
 |-
 |}
 
