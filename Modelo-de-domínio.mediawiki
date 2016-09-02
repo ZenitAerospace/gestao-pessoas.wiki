@@ -2,9 +2,16 @@
 {|
 !Data!!Versão!!Descrição!!Autor
 |-
-|30/08/2016||1.0||Modelo de domínio||Eduardo Nunes
+|30/08/2016||0.1||Modelo de domínio||Eduardo Nunes
+|-
+|30/08/2016||0.2||Modelo de domínio||Eduardo Nunes
 |-
 |}
 
+=Modelo de domínio versão 0.2=
+[[images/DomainV2.png]]
+
+=Modelo de domínio versão 0.1=
 [[images/v0.1ModeloDominio.png]]
-Modelo de domínio versão 0.1
+
+

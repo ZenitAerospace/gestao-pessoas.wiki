@@ -2,7 +2,7 @@
 {|
 !Data!!versão!!Descrição!!Autor
 |-
-|31/08/2016||1.0||Criação do diagrama para 2 perfis
+|31/08/2016||1.0||Criação do diagrama para 2 perfis||Marcelo Ferreira
 |-
 |}
 
