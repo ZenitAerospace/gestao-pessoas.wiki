@@ -6,7 +6,12 @@
 |-
 |30/08/2016||1.0||Priorização de casos de uso||Matheus Miranda e Marcelo Herton
 |-
+|31/08/2016||1.1||Adicionando versão 1.1||Eduardo Nunes
+|-
 |}
 
+==UseCase Diagram 1.1==
+[[images/UCv2.png]]
+
+==UseCase Diagrama 1.0==
 [[images/UseCase Diagram 1.2.png]]
-UseCase Diagram 1.0
