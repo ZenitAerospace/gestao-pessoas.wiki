@@ -2,7 +2,7 @@
 {|
 !Data!!Versão!!Descrição!!Autor
 |-
-|30/08/2016||1.0||Criação do caso de uso||Marcelo Ferreira
+|30/08/2016||1.0||Criação do caso de uso
 |-
 |}
 =UC 02 - Administrar informações acadêmicas=
