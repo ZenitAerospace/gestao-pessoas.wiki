@@ -1,10 +1,10 @@
 =Histórico de versão=
 {|
-!Data!!Versão!!Descrição!!Autor
+!Data!!Versão!!Descrição
 |-
-|30/08/2016||0.1||Modelo de domínio||Eduardo Nunes e Artur Bersan
+|30/08/2016||0.1||Modelo de domínio
 |-
-|30/08/2016||0.2||Modelo de domínio||Eduardo Nunes
+|30/08/2016||0.2||Modelo de domínio
 |-
 |}
 
