@@ -8,9 +8,10 @@
 |-
 |}
 
-[[images/v0.1ModeloDominio.png]]
-Modelo de domínio versão 0.1
-
-
+=Modelo de domínio versão 0.2=
 [[images/DomainV2.png]]
-Modelo de domínio versão 0.2
+
+=Modelo de domínio versão 0.1=
+[[images/v0.1ModeloDominio.png]]
+
+
