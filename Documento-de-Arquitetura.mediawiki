@@ -1,6 +1,6 @@
 =Tabela de histórico=
 {|
-!Data!!Versão!!Modificação!!Autor
+!Data!!Versão!!Modificação
 |-
 |26/08/2016||0.1||Criando documento de arquitetura
 |-
