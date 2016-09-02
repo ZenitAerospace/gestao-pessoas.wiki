@@ -1,0 +1,66 @@
+=Tabela de histórico=
+{|
+!Data!!Versão!!Descrição!!Autor
+|-
+|31/08/2016||0.1||Adiconados contrato para principais ações do assessor||Marcelo Ferreira
+|-
+|01/09/2016||0.2||Adicionados contrato para modificar perfil de membros||Marcelo Ferreira
+|}
+=Contratos=
+{|
+!Nome||editarInformaçõesPessoais()
+|-
+!Responsabilidades||Fazer alterações nas informações de um membro.
+|-
+!Tipo||Sistema
+|-
+!Referênciass cruzadas||Caso de uso: manter informações pessoais.
+|-
+!Exceções||* Se algum dados estiver inválido, exibir mensagem.
+* Não encontra os dados do usuário que se deseja alterar, indicar erro.
+|-
+!Pré-condições||Usuário ter cadastrado informação pessoal.
+|-
+!Pós-condições||Altera os atributos da informação pessoal. Atualiza data de ultima modificação.
+|-
+|}
+----
+{|
+!Nome||adicionarDisciplinasPerfil()
+|-
+!Responsabilidades||Relacionar disciplinas cursadas e cursando pelo usuário ao perfil dele.
+|-
+!Tipo||Sistema
+|-
+!Referênciass cruzadas||Caso de uso: manter informações acadêmicas,manter disciplinas.
+|-
+!Exceções||Tentar associar disciplina inexistente, gera erro.
+|-
+!Pré-condições||* Usuário ter cadastrado informação acadêmica.
+* Haver ao menos uma disciplina já registrada.
+* Disciplina não está associada ao perfil acadêmico.
+|-
+!Pós-condições||Relação criada entre disciplina e informação acadêmica.
+|-
+|}
+----
+{|
+!Nome||modificarPerfilMembro()
+|-
+!Responsabilidades||Fazer alteração no perfil de responsabilidade do membro.
+|-
+!Tipo||Sistema
+|-
+!Referênciass cruzadas||Caso de uso: Gerenciar permissões.
+|-
+!Exceções||* Tentar associar perfil inexistente, gera erro.
+* Usuário sem permissão para alterar, indica recurso inexistente.
+|-
+!Pré-condições||* Existir ao menos um perfil cadastrado.
+* Haver usuários registrados.
+* Usuários administradores não disponíveis.
+* Usuário ter permissão para alterar perfis.
+|-
+!Pós-condições||Atributo perfil modificado no usuário.
+|-
+|}
