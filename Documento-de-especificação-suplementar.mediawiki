@@ -24,8 +24,6 @@ As mudanças na especificações de caso de uso afetam diretamente as definiçõ
 ==1.4) Visão Geral==
 Este documento está organizado em tópicos, no qual cada tópico descreve os requisitos não funcionais e seus intervalos de qualidade.
 
-'''Funcionalidades:''' contém as funcionalidades do sistema.
-
 '''Usabilidade:''' define padrões designe de interface que devem ser seguidas para garantir uma boa usabilidade ao usuário final.
 
 '''Privacidade:''' algumas informações são confidênciais e não podem ser vistas por qualquer pessoas.
@@ -38,28 +36,26 @@ Este documento está organizado em tópicos, no qual cada tópico descreve os re
 
 '''Compatibilidade:''' define a compatibilidade do software com os browser.
 
-=2) Funcionalidades=
-\#Adicionar os casos de uso e suas breve descrições ( adiconar id do UC )
-=3) Usabilidade=
+=2) Usabilidade=
 Define as métricas e métodos para garantir uma boa usabilidade que deven ser seguidos pelos desenvolvedores
-=4) Privacidade=
+=3) Privacidade=
 Somente usuários com nível de autorização suficiente podem visualizar informações de outros membros dadas como privadas ( e.g. CPF ), para garantir que dados pessoais dos usuários não sejam divulgadas por qualquer outro.
 
 Deve ser possível identificar as pessoas que fizeram pedido de visualização da informação pelo log do sistema e limitar o número de usuários que possuem acesso ao dado.
-=5) Integridade=
+=4) Integridade=
 Os dados fornecidos pelo cliente por meio de formulários de cadastro de alguma informação, devem ser persistidos em memória não volátil.
 '''Formulários:''' informações inseridas pelo usuário, que serão persistidas, devem conter um validador para evitar que dados incorretos sejam inseridos.
-=6) Padrões de projeto=
+=5) Padrões de projeto=
 ==Arquitetural==
 '''MVC:''' O padrão arquitetural baseado em camadas o Model-View-Controller. O código deve ficar estruturado em pacotes de forma que o padrão seja obedecido.
-=7) Interface de comunicação=
+=6) Interface de comunicação=
 O software deve possuir uma interface de comunicação para garantir que seja possível obter as informações disponíveis no sistema por meio de requisições HTTP, desde que contenha a devida autenticação.
 Os dois padrões de dados adotados para a comunicação serão os formatos:
 
 '''html:''' no qual contém o conteúdo completo para visualização com um browser compatível. 
 
 '''json:''' contém os dados dos objetos desejados serializados no formato json.
-=8) Compatibilidade=
+=7) Compatibilidade=
 Deve ter compatibilidade com os navegadores de internet para computador da mozilla firefox Versão 48.0 (64-bit), google chrome versão 46.0 (64-bit).
 
 Deve possuir compatibilidade com browser de dispositivos móveis que possuem o sistema operacional Android 4.4 ou superior, browser Google chrome versão 28.0 ou superior.
