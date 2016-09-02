@@ -1,8 +1,8 @@
 =Histórico de versão=
 {|
-!Data!!Versão!!Descrição!!Autor
+!Data!!Versão!!Descrição
 |-
-|30/08/2016||1.0||Criação do caso de uso||Matheus Miranda
+|30/08/2016||1.0||Criação do caso de uso
 |-
 |}
 =UC 03 - Inserir Grade Horária=
