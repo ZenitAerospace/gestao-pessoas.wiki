@@ -2,11 +2,11 @@
 {|
 !Data!!Versão!!Modificação!!Autor
 |-
-|26/08/2016||0.1||Criando documento de arquitetura||Eduardo Nunes
+|26/08/2016||0.1||Criando documento de arquitetura
 |-
-|28/08/2016||0.2||Edição visão geral, principais pacotes da arquitetura, metas e restrições ||Marcelo Ferreira
+|28/08/2016||0.2||Edição visão geral, principais pacotes da arquitetura, metas e restrições 
 |-
-|29/08/2016||0.3||Edição visão dos Casos de Uso, metas e restrições, e representação da arquitetura||Eduardo Nunes
+|29/08/2016||0.3||Edição visão dos Casos de Uso, metas e restrições, e representação da arquitetura
 |}
 
 = 1) Introdução =
