@@ -1,12 +1,12 @@
 =Histórico de versão=
 {|
-!Data!!Versão!!Descrição!!Autor
+!Data!!Versão!!Descrição
 |-
-|25/08/2016||1.0||Criação do diagrama||Matheus Miranda
+|25/08/2016||1.0||Criação do diagrama
 |-
-|30/08/2016||1.0||Priorização de casos de uso||Matheus Miranda e Marcelo Herton
+|30/08/2016||1.0||Priorização de casos de uso
 |-
-|31/08/2016||1.1||Adicionando versão 1.1||Eduardo Nunes
+|31/08/2016||1.1||Adicionando versão 1.1
 |-
 |}
 
