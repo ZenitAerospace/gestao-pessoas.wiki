@@ -1,10 +1,10 @@
 =Tabela de histórico=
 {|
-!Data!!Versão!!Descrição!!Autor
+!Data!!Versão!!Descrição
 |-
-|31/08/2016||0.2||Adição dos termos comuns a equipe de desenvolvimento e gestão||Marcelo Ferreira
+|31/08/2016||0.2||Adição dos termos comuns a equipe de desenvolvimento e gestão
 |-
-|01/09/2016||1.0||Mini cursos adicionado, revisão dos demais termos||Marcelo Ferreira
+|01/09/2016||1.0||Mini cursos adicionado, revisão dos demais termos
 |}
 =Introdução=
 ==Escopo==
