@@ -1,9 +1,8 @@
 ## Histórico de versão
-| Data | Versão | Descrição | Autor |
+| Data | Versão | Descrição | 
 |---|---|---|---|---|
-| 22/08/2016 | 0.1 | Criação do plano de iteração | Eduardo Nunes |
-| 22/08/2016 | 0.2 | Add links para os respectivos documentos | Eduardo Nunes |
-
+| 22/08/2016 | 0.1 | Criação do plano de iteração |
+| 22/08/2016 | 0.2 | Add links para os respectivos documentos | 
 | Atividade  | Descrição  | Responsável | Anexo do documento |
 |---|---|---|---|---|
 | Definir tema de projeto | Realizar reunião para brainstorming de temas e analisar as possibildades | Equipe | -| 
