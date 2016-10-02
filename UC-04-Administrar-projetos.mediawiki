@@ -1,0 +1,55 @@
+=Histórico de versão=
+{|
+!Data!!Versão!!Descrição
+|-
+|27/10/2016||1.0||Criação do caso de uso
+|-
+|}
+=UC 04 - Administrar projetos=
+==Descrição==
+Adicionar, alterar e visualizar informações de nome do projeto, descrição do projeto e gerente do projeto. Sendo estes campos obrigatórios.
+
+==Atores==
+* Assessor (principal)
+* Gestor de pessoas
+* Gestor
+
+==Fluxo de eventos==
+===Fluxo principal===
+# Assessor seleciona opção informações de projetos.
+# Sistema carrega uma lista com todos os projetos. [FA1]
+# Ator seleciona o projeto que deseja saber mais.
+# Vê as informações e o caso de uso se encerra. [FA2]
+
+===Fluxo alternativo===
+FA1 - Informações não cadastradas.
+# É exibido um botão para adicionar projeto.
+# Sistema redireciona para formulário de cadastro. [FA3]
+# Assessor insere as informações.
+# Sistema verifica as informações. [FA4]
+# Sistema salva os dados.
+# Volta para passo 2 do Fluxo principal.
+----
+FA2 - Editar informações.
+# Sistema monta formulário com dados do projeto. [FA3]
+# Assessor modifica as informações.
+# Sistema verifica as informações. [FA4]
+# Sistema salva os dados.
+# Volta para passo 2 do Fluxo principal.
+----
+FA3 - Não é o usuário com permissão.
+
+:Não possui atribuições de Gestor. O sistema retorna as informações do projeto e o caso de uso se encerra.
+----
+FA4 - Formulário inválido
+# Sistema retorna mensagem de erro com os campos que contém erro.
+# Assessor corrige as informações.
+# Retorna ao passo que iniciou esse fluxo alternativo.
+----
+FA5 - Cancelamento
+
+:Em qualquer momento, o assessor poderá sair para outra página, dessa forma informações que não foram salvas serão perdidas.
+==Pré-condições==
+Não há.
+==Pós-condições==
+Informações do projeto inseridas ou alteradas.
