@@ -21,6 +21,7 @@
 * [[UC-01---Manter-disciplinas]]
 * [[UC-02---Administrar-informações acadêmicas]]
 * [[UC-03-Inserir-Grade-Horária]]
+* [[UC-04-Administrar projetos]]
 ----
 '''Implementação'''
 * [[Folha de estilo]]
