@@ -7,6 +7,8 @@
 |28/08/2016||0.2||Edição visão geral, principais pacotes da arquitetura, metas e restrições 
 |-
 |29/08/2016||0.3||Edição visão dos Casos de Uso, metas e restrições, e representação da arquitetura
+|-
+||25/10/2016||0.4||Atualizando versão do diagrama de classe
 |}
 
 = 1) Introdução =
@@ -79,9 +81,11 @@ Caso de uso que permite que o Gestor de Pessoas possa alterar as pemissões de c
 ''' Diagrama de Classes ''' 
 
 '' Models ''
+'' Versão02 ''
+[[images/diagramaClasse.png]]
 
+'' Versão01 ''
 [[images/Class diagram Models 1.0.png]]
-
 ''Controllers''
 
 [[images/Class diagram Controllers 1.0.png]]
