@@ -8,7 +8,12 @@
 |-
 |31/08/2016||1.1||Adicionando versão 1.1
 |-
+|30/00/2016||1.1||Casos de uso modificados
+|-
 |}
+
+==UseCase Diagram 2.0==
+[[images/UCv3.png]]
 
 ==UseCase Diagram 1.1==
 [[images/UCv2.png]]
