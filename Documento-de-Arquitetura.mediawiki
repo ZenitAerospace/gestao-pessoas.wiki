@@ -81,6 +81,10 @@ Caso de uso que permite que o Gestor de Pessoas possa alterar as pemissões de c
 ''' Diagrama de Classes ''' 
 
 '' Models ''
+
+'' Versão03 ''
+[[images/Class Diagram Models 3.0.jpg]]
+
 '' Versão02 ''
 [[images/Class Diagram Models 2.0.png]]
 
