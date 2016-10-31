@@ -12,6 +12,10 @@
 |-
 |}
 
+
+==UseCase Diagram 3.0==
+[[images/casodeuso.png]]
+
 ==UseCase Diagram 2.0==
 [[images/UCv3.png]]
 
