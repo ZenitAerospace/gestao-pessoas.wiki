@@ -86,12 +86,15 @@ Caso de uso que permite que o gestor possa ter acesso à todas as informações 
 Caso de uso que permite que o Gestor de Pessoas possa alterar as permissões de cada usuário do sistema, definindo assim que papel este possui e quais ações ele pode realizar.
 
 ==5.1) Diagrama do Casos de Uso==
-===Atores===
+==5.1.1) Atores==
+===Gestor de pessoas===
+Este ator representa o gestor de pessoas que herda todas as funcionalidades dos Gestores. E tem funções a mais do que os outros atores como: inserir membros, administrar projetos e gerenciar permissões.
+===Gestores===
+Este ator representa os gestores que controlam as informações de todos os usuários, interessados em buscar análise dos dados registrados. Este herda todas as funcionalidades dos Assessores.
+===Assessores===
+Este ator representa os membros comuns da empresa, que podem apenas manter seus dados e realizar buscas.
 
-Gestor de pessoas 	Este ator representa o gestor de pessoas que herda todas as funcionalidades dos Gestores. E tem funções a mais do que os outros atores como: inserir membros, administrar projetos e gerenciar permissões.
-Gestores	Este ator representa os gestores que controlam as informações de todos os usuários, interessados em buscar análise dos dados registrados. Este herda todas as funcionalidades dos Assessores.
-Assessores	Este ator representa os membros comuns da empresa, que podem apenas manter seus dados e realizar buscas.
-
+==5.1.2) Diagrama==
 COLOCAR AQUI LINK PARA O DIAGRAMA DE CASO DE USO
 
 ==6) Visão lógica==
