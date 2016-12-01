@@ -19,10 +19,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Este documento visa manter um padrão, com a finalidade de prevenir conflitos, e também servindo de base para a construção do código, orientando os desenvolvedores da aplicação, oferecendo suporte quanto as tecnologias a serem utilizadas neste projeto. 
 
-==1.3) Referência==
-
-FAZER ESSE TÓPICO
-
 ==1.4) Visão geral==
 Este documento será apresentado da seguinte forma:
 
@@ -53,17 +49,32 @@ Este documento será apresentado da seguinte forma:
 '''Logar no sistema: '''
 Caso de Uso que representa a funcionalidade de login no sistema.
 
-'''Manter cadastro de informações pessoais: '''
-Esse caso de uso representa as funcionalidades que permitem ao usuário criar, remover, editar e visualizar informações pessoais.
+'''Administrar cadastro de informações pessoais: '''
+Este caso de uso representa as funcionalidades que permitem ao usuário criar, remover, editar e visualizar informações pessoais.
 
-'''Manter informações acadêmicas: '''
-Esse caso de uso permite que o usuário possa criar, editar, e visualizar suas informações acadêmicas, de modo que o gestor possa definir tarefas adequadas a cada usuário.
+'''Administrar informações acadêmicas: '''
+Este caso de uso permite que o usuário possa criar, editar, e visualizar suas informações acadêmicas, de modo que o gestor possa definir tarefas adequadas a cada usuário.
 
-'''Ver disciplinas: '''
-Caso de uso que permite que os usuário possam ver as disciplinas cadastradas pelo gestor.
+'''Inserir grade horária'''
+Este caso de uso representa a funcionalidade de inserir e remover disciplinas em uma grade horária.
 
-'''Administrar disciplinas: '''
-Caso de uso que permite que o gestor possa cadastrar, remover e editar disciplinas no sistema.
+'''Manter disciplinas: '''
+Caso de uso que permite que o gestor possa cadastrar, visualizar, remover e editar disciplinas no sistema.
+
+'''Inserir assessor'''
+Caso de uso que representa a criação de um membro e a definição do tipo de membro.
+
+'''Pesquisar usuário'''
+Caso de uso que representa a pesquisa de um usuário por nome ou email no sistema.
+
+'''Manter habilidades'''
+Caso de uso que permite que aos membros inserir, visualizar, remover e editar informações de habilidades extras.
+
+'''Manter estágios'''
+Caso de uso que permite que aos membros inserir, visualizar, remover e editar informações de estágios feitos.
+
+'''Manter projetos externos'''
+Caso de uso que permite que aos membros inserir, visualizar, remover e editar informações de projetos externos.
 
 '''Manter informações internas: '''
 Caso de uso que permite que o gestor possa acompanhar o desenvolvimento das atividades por parte dos funcionários, a fim de ficar ciente do desempenho deles dentro da empresa.
@@ -72,9 +83,11 @@ Caso de uso que permite que o gestor possa acompanhar o desenvolvimento das ativ
 Caso de uso que permite que o gestor possa ter acesso à todas as informações à respeito de experiências externas do membros, em relação à cursos, projetos realizados ou que já participou, e áreas de interesse.
 
 '''Gerenciar permissões: '''
-Caso de uso que permite que o Gestor de Pessoas possa alterar as pemissões de cada usuário do sistema, definindo assim que papel este possui e quais ações ele pode realizar.
+Caso de uso que permite que o Gestor de Pessoas possa alterar as permissões de cada usuário do sistema, definindo assim que papel este possui e quais ações ele pode realizar.
 
-==5.1) Realização de Casos de Uso==
+==5.1) Diagrama do Casos de Uso==
+
+COLOCAR AQUI LINK PARA O DIAGRAMA DE CASO DE USO
 
 ==6) Visão lógica==
 
