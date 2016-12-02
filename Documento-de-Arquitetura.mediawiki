@@ -159,7 +159,7 @@ Pacote responsável por todo código da aplicação, é composta pelos principai
 
 ==8) Padrões arquiteturais identificados no projeto==
 
-===8.1) Padrões GRAASP===
+===8.1) Padrões GRASP===
 [[images/PureFabrication.png]]
 
 ===8.2) Padrões GOF===
@@ -167,7 +167,7 @@ Pacote responsável por todo código da aplicação, é composta pelos principai
 [[images/Composite.png]]
 
 ==== Strategy e Singleton ====
-[[images/strategy.png]]
+[[images/strategy.jpg]]
 
 ==== Observer ====
 [[images/observer.png]]
