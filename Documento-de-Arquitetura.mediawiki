@@ -95,7 +95,7 @@ Este ator representa os gestores que controlam as informações de todos os usu�
 Este ator representa os membros comuns da empresa, que podem apenas manter seus dados e realizar buscas.
 
 ==5.1.2) Diagrama==
-COLOCAR AQUI LINK PARA O DIAGRAMA DE CASO DE USO
+* [[Diagrama de casos de uso]]
 
 ==6) Visão lógica==
 
@@ -103,8 +103,12 @@ COLOCAR AQUI LINK PARA O DIAGRAMA DE CASO DE USO
 
 '' Models ''
 
+
+'' Versão04 ''
+[[images/diagramClass.jpg]]
+
 '' Versão03 ''
-[[images/Class Diagram Models 3.0.jpg]]
+[[images/Class Diagram Models 3.0.png]]
 
 '' Versão02 ''
 [[images/Class Diagram Models 2.0.png]]
@@ -133,10 +137,9 @@ COLOCAR AQUI LINK PARA O DIAGRAMA DE CASO DE USO
 '''Pacote config'''
 
 &nbsp;&nbsp;&nbsp;&nbsp;O pacote config contém os arquivos responsáveis por configurar aspectos relevantes da aplicação nos seus diferentes estágios: produção, teste e desenvolvimento.
-                  
-=7) Pacotes de Design Significativos do Ponto de Vista da Arquitetura=
+==7) Pacotes de Design Significativos do Ponto de Vista da Arquitetura==
 
-==7.1) Pacote app==
+===7.1) Pacote app===
 Pacote responsável por todo código da aplicação, é composta pelos principais pacotes abaixo:
 
 ===7.1.1) Model===
@@ -154,10 +157,10 @@ Pacote responsável por todo código da aplicação, é composta pelos principai
 ==7.2) Pacote Lib==
 &nbsp;&nbsp;&nbsp;&nbsp;Como as controllers são responsáveis por processar as requisições dos usuários e fazer a ponte entre a camada model e view, este pacote serve para armazenar códigos que auxiliem o processamento das controllers. Além do código para auxilio das ''controllers'', pode conter código para bibliotecas externas que foram adicionadas ao projeto.
 
-=8) Padrões arquiteturais identificados no projeto=
+==8) Padrões arquiteturais identificados no projeto==
 
-==8.1) Padrões GRAASP==
+===8.1) Padrões GRAASP===
 [[images/PureFabrication.png]]
 
-==8.2) Padrões GOF==
+===8.2) Padrões GOF===
 [[images/Composite.png]]
