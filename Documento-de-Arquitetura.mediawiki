@@ -105,10 +105,10 @@ Este ator representa os membros comuns da empresa, que podem apenas manter seus 
 
 
 '' Versão04 ''
-[[images/diagramClass.jpg]]
+[[images/diagramClass.png]]
 
 '' Versão03 ''
-[[images/Class Diagram Models 3.0.png]]
+[[images/Class Diagram Models 3.0.jpg]]
 
 '' Versão02 ''
 [[images/Class Diagram Models 2.0.png]]
