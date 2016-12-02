@@ -12,6 +12,8 @@
 |-
 |}
 
+==UseCase Diagram 4.0==
+[[images/UCv04.png]]
 
 ==UseCase Diagram 3.0==
 [[images/casodeuso.png]]
