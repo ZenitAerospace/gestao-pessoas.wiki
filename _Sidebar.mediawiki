@@ -25,4 +25,3 @@
 ----
 '''Implementação'''
 * [[Folha de estilo]]
-* [[Diagrama de classes]]
