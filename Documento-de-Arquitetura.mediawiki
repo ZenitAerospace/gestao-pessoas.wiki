@@ -105,7 +105,7 @@ Este ator representa os membros comuns da empresa, que podem apenas manter seus 
 
 
 '' Versão04 ''
-[[images/diagramClass.png]]
+[[images/diagramClass.jpg]]
 
 '' Versão03 ''
 [[images/Class Diagram Models 3.0.jpg]]
@@ -163,4 +163,11 @@ Pacote responsável por todo código da aplicação, é composta pelos principai
 [[images/PureFabrication.png]]
 
 ===8.2) Padrões GOF===
+==== Composite ====
 [[images/Composite.png]]
+
+==== Strategy e Singleton ====
+[[images/strategy.png]]
+
+==== Observer ====
+[[images/observer.png]]
