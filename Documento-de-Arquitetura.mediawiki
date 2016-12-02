@@ -167,7 +167,7 @@ Pacote responsável por todo código da aplicação, é composta pelos principai
 [[images/Composite.png]]
 
 ==== Strategy e Singleton ====
-[[images/strategy.jpg]]
+[[images/strategy.png]]
 
 ==== Observer ====
-[[images/observer.png]]
+[[images/observer.jpg]]
