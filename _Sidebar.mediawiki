@@ -25,3 +25,7 @@
 ----
 '''Implementação'''
 * [[Folha de estilo]]
+----
+'''Contribuindo'''
+* [[Configuração de ambiente]]
+* [[Políticas do repositório]]
