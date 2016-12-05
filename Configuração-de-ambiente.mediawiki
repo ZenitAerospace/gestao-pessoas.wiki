@@ -1,0 +1,98 @@
+= Configuração de ambiente automatizada =
+== Instalação ==
+Como aplicação de emulação das máquinas virtuais, será usado o virtualbox, caso não tenha instalado é preciso fazê-lo.
+
+ sudo apt-get update
+ sudo apt-get install virtualbox
+
+Para instalar o vagrant, deve ser seguido o [[ guia de instalação|https://www.vagrantup.com/docs/installation/]]. Nesta etapa foi utilizada a versão Debian 8 64 bits, sendo possível instalar de duas maneiras diferentes.
+
+'''RECOMENDADO:''' Utilizado o gerenciador de pacotes
+ sudo apt-get update
+ sudo apt-get install vagrant
+
+'''POUCO RECOMENDADO:''' Baixando e instalando o pacote manualmente
+ cd /tmp
+ wget https://releases.hashicorp.com/vagrant/1.8.7/vagrant_1.8.7_x86_64.deb
+ sudo dpkg --install vagrant_1.8.7_x86_64.deb
+
+
+== Configurando Box ==
+Usando a box do '''Debian''' '''Jessie''' 64 bits como base para configuração do servidor e criar a pasta para o projeto
+
+Baixar box do debian Jessie
+ vagrant box add debian/jessie64 https://atlas.hashicorp.com/debian/boxes/jessie64
+
+Criando pasta do projeto e iniciando a imagem
+ mkdir ~/project_zenit
+ cd ~/project_zenit
+ vagrant init debian/jessie64
+
+Na pasta do '''project_zenit''' será criado apenas o '''Vagrantfile''' default, este deverá ficar da seguinte forma:
+
+ # -*- mode: ruby -*-
+ # vi: set ft=ruby :
+ # Please don't change it unless you know what you're doing.
+ Vagrant.configure("2") do |config|
+  # Define the name of the box used to start the machine
+  config.vm.box = "debian/jessie64"
+  # Define a network to allow host-only access
+  config.vm.network "private_network", ip: "192.168.33.10"
+  # Configure to bind the port of host 8000 to guest 3000 used by rails
+  config.vm.network "forwarded_port", guest: 3000, host: 8000
+  # config.vm.provider "virtualbox" do |vb|
+  # # Display the VirtualBox GUI when booting the machine
+  # # vb.gui = true
+  # # Customize the amount of memory on the VM:
+  # # vb.memory = "1024"
+  # end
+  # Define a configuration script to execute and configure all necessary things
+  # in virtual machine in first creation
+  config.vm.provision :shell, path: 'gcs.sh'
+ end
+
+Deve ser criado um arquivo chamado '''gcs.sh''', no '''mesmo diretório''' do '''Vagrantfile''' com o seguinte conteúdo:
+
+ #!/bin/bash
+ # Update index of packages and install essential softwares
+ apt-get update
+ apt-get install -y git curl
+ sudo -su vagrant
+ ## Instaling RVM - ruby environment manager
+ # Obtain gpg key for rmv install
+ gpg --keyserver hkp://keys.gnupg.net:80 --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+ # Show progess bar while download rvm
+ echo progress-bar >> ~/.curlrc
+ # Download the installer for rvm and install the ruby stable version
+ \curl -sSL https://get.rvm.io | bash
+ # Set rvm to actual shell bash
+ source /usr/local/rvm/scripts/rvm && source /home/vagrant/.rvm/scripts/rvm
+ # Install ruby version of project
+ rvm install 2.2.1
+ # Define ruby 2.2.1 as default
+ rvm use --default 2.2.1
+ # Install Rails 4.2.4 without Documentation to speedup
+ gem install rails --version 4.2.4 --no-doc --no-ri
+ # Clone repository
+ git clone https://github.com/ZenitAerospace/gestao-pessoas.git
+ # Change the permissions of this directory to user execute too
+ sudo chmod -R 755 gestao-pessoas/
+ sudo chown -R vagrant gestao-pessoas/
+ # Move to repository
+ cd gestao-pessoas
+ # Install gem and dependencies
+ bundle install
+ # Configure database
+ rake db:create
+ rake db:migrate
+ rake db:seed
+
+
+== Usando a box ==
+Após a criação e alteração destes arquivos, deve-se realizar a configuração e inicialização da máquina
+
+ # Inicia máquina virtual
+ vagrant up
+
+ # Acessa máquina virutal
+ vagrant ssh
