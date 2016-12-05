@@ -1,0 +1,60 @@
+= Política de uso do repositório =
+[[https://upload.wikimedia.org/wikipedia/commons/8/82/Branch_politic.png]]
+
+A ferramenta utilizada para o gerenciamento de versões do software é o git, no qual o repositório é publico e está disponível no ''forge'' GitHub.
+
+== Commits ==
+Aos contribuidores que desejarem ajudar no projeto, deverão seguir o seguinte padrão para realizar os commits.
+* Primeira letra do título e corpo (se houver) devem ser maiúsculas;
+* O título e corpo do commit deverão estar em inglês;
+* O tempo verbal utilizado deverá ser o presente ('''e.g.''' Add class; Modify method; Remove element from home page);
+* Commits que fecham issue, deve ser indicado no corpo do commit com os comandos aceitos pelo [GitHub|https://help.github.com/articles/closing-issues-via-commit-messages/]. 
+* Commits de merge devem indicar os arquivos que ocorreram conflitos.
+
+== Estrura básica ==
+A estrutura básica do repositório terá duas branchs principais.
+
+'''Branch master:''' Esta branch contém o código dos pontos de entrega, ou seja, o código fonte da aplicação que será enviado para produção. Esta branch é atualizada pela branch development.
+
+'''Branch development:''' Contém o código fonte estável produzido durante o desenvolvimento, ou seja, contém o código fonte das funcionalidades que terminaram e estão sendo integradas com as demais.
+
+== Criação de branch ==
+Para a criação de novas branchs há duas principais separações, criação de novas funcionalidades e resolução de bugs.
+
+=== Novas funcionalidades ===
+Novas funcionalidades são específicadas de alguma forma, seja em caso de uso ou em história de usuário. Assim, o nome da branch a ser criada deve possuir a identificação da funcionalidade que está sendo implementada.
+
+Sempre que for iniciada uma nova branch de funcionalidade, esta deverá sempre ser criada a partir da branch development da estrutura básica. Devido a isto, a nova funcionalidade conterá outras funcionalidades que ainda não estão em produção. Sendo assim, não é permitido a criação a partir de outras funcionalidades, da branch master ou issues.
+{| class="wikitable"
+|+Exemplo de branch para funcionalidades
+!Funcionalidade
+!Branch
+|-
+|UC 01 - Manter funcionário
+|UC01
+|-
+|UC 02 - Busca avançada
+|UC02
+|}
+
+=== Resolução de bugs ===
+Para a resolução de bugs, deverá ser criada uma branch cujo nome é o identificador da issue, ou seja, o nome da branch deverá conter o nome Issue, seguido do número identificador da issue ou nome.
+
+Tabela 
+{| class="wikitable"
+|+Exemplo de branch para issues
+!Issue
+!Branch
+|-
+|Issue 01 - Erro da validação no formulário
+|Issue01
+|-
+|Issue 02 - Nome de usuário não aparecendo
+|Issue02
+|-
+|Issue - Bug ao salvar usuário sem nome
+|IssueBugSaveUser
+|}
+
+== Junção de branch ==
+A realização de junções de branch (''merge)'' ou ''pull-request'' será realizado apenas na branch pai. Ou seja, se uma branch Issue01 foi criada a partir da UC01, esta deverá ser mesclada a UC01.
