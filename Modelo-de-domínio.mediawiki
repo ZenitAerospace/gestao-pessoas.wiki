@@ -7,13 +7,13 @@
 |30/08/2016||0.2||
 |-
 |}
-[[#NameOfAnchorHere| test]]
+[[#See also| test]]
 
 =Modelo de domínio versão 0.2=
 [[images/DomainV2.png]]
 
 =Modelo de domínio versão 0.1=
-<div id="NameOfAnchorHere">optional text</div>
+{{anchor|See also}}
 [[images/v0.1ModeloDominio.png]]
 
 
