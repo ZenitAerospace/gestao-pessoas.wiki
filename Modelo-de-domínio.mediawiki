@@ -4,7 +4,7 @@
 |-
 |30/08/2016||0.1||Modelo de domínio
 |-
-|30/08/2016||0.2||Modelo de domínio
+|30/08/2016||0.2||[Modelo de domínio versão 0.1][]
 |-
 |}
 
